@@ -5,3 +5,5 @@ sentence-transformers
 pypdf
 python-dotenv
 openai
+groq
+pytest
