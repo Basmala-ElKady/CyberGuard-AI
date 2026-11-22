@@ -1,0 +1,11 @@
+﻿question,expected_topic
+"How can I identify a phishing email?","Phishing Prevention"
+"What should I do after clicking a suspicious link?","Incident Response"
+"How should passwords be securely stored?","Password Storage"
+"What is SQL Injection?","SQL Injection Prevention"
+"How can developers prevent XSS attacks?","Cross-Site Scripting Prevention"
+"What is Multi-Factor Authentication?","Multifactor Authentication"
+"What is the purpose of HTTPS?","Transport Layer Security"
+"How can I secure an API?","API Security"
+"What is the difference between hashing and encryption?","Cryptographic Storage"
+"How can I protect my Wi-Fi network?","Network Security"
