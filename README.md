@@ -57,11 +57,3 @@ Use the same 10+ questions in two experiments:
 
 Evaluate relevance, correctness, and completeness. Report actual results only.
 
-## Team Task Assignments
-
-See the `team/` directory:
-- `team/Basmala.md`
-- `team/Hany.md`
-- `team/Mohamed.md`
-- `team/Hoda.md`
-- `team/TEAM_WORKFLOW.md`
