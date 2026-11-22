@@ -1,0 +1,31 @@
+Title: CISA Secure Our World - Recognize and Report Phishing
+Publisher: CISA (Cybersecurity and Infrastructure Security Agency)
+Topic: phishing
+Source URL: https://www.cisa.gov/secure-our-world/recognize-and-report-phishing
+Retrieved from: https://www.cisa.gov/secure-our-world/recognize-and-report-phishing (via web fetch tool)
+License: US Government work
+Date retrieved: 2026-11-22
+Note: This file holds a condensed summary of the CISA page's key points, not a verbatim copy. The full page was not retrievable as raw text in this environment. Replace with the full page text if you want a verbatim copy.
+----------------------------------------
+
+Recognize and Report Phishing (CISA, Secure Our World)
+
+What phishing is:
+Criminals send deceptive emails, text messages, social media messages, or phone calls, often posing as trusted people or organizations, to trick victims into opening harmful links or attachments or sharing personal information.
+
+How to recognize phishing:
+- Urgent or emotional language that pressures you to act quickly.
+- Requests for personal or financial information.
+- Untrusted shortened URLs and look-alike sender addresses or links.
+- Good spelling and grammar no longer reliably indicate a legitimate message.
+
+What to do:
+- Resist: do not click on suspicious offers, links, or attachments.
+- Report: use the sender's report option or your email provider's "report spam" or "report phishing" feature.
+- Delete: remove the message without replying, opening attachments, or clicking any link, including "unsubscribe" links.
+- Verify independently: if a message might be real, contact the company or person through a website or phone number you already trust, not the contact details in the message.
+
+Other protections that reduce phishing risk:
+- Use strong, unique passwords and a password manager.
+- Turn on multifactor authentication (MFA) for important accounts.
+- Install software updates promptly.

@@ -1,0 +1,15 @@
+Title: Zero Trust Architecture (SP 800-207)
+Publisher: NIST
+Topic: Zero trust
+Source URL: https://csrc.nist.gov/pubs/sp/800/207/final
+Content type: summary (paraphrased key points, not verbatim)
+License: Public domain (US Government work)
+Date retrieved: 2026-11-22
+Note: Source URL was supplied by the author and could not be fetched from this environment; open it once to confirm before submission.
+----------------------------------------
+
+Resource-focused access decisions
+
+Zero trust architecture focuses on protecting resources such as services and data. Network location and ownership alone do not establish trust. An organization evaluates the identity of the requester and the device before establishing access to an enterprise resource.
+
+Use policy decisions that consider available context such as asset posture and identity, and grant access for the requested resource under the applicable policy. The same principles apply when resources and users are distributed across remote sites and cloud services. An internal network address is insufficient proof of permission.

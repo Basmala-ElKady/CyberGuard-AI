@@ -1,0 +1,15 @@
+Title: The NIST Cybersecurity Framework (CSF) 2.0
+Publisher: NIST
+Topic: Cybersecurity risk management
+Source URL: https://www.nist.gov/publications/nist-cybersecurity-framework-csf-20
+Content type: summary (paraphrased key points, not verbatim)
+License: Public domain (US Government work)
+Date retrieved: 2026-11-22
+Note: Source URL was supplied by the author and could not be fetched from this environment; open it once to confirm before submission.
+----------------------------------------
+
+Six CSF functions
+
+The NIST Cybersecurity Framework groups cybersecurity outcomes into six functions: Govern, Identify, Protect, Detect, Respond, and Recover. Govern sets risk direction and responsibilities. Identify helps the organization understand assets and risks. Protect covers safeguards. Detect covers discovery and analysis of possible incidents. Respond covers actions after detection, and Recover concerns restoring affected operations.
+
+An organization can describe its current and target outcomes with profiles and prioritize gaps between them. The framework gives organizations common language for cybersecurity outcomes and can be applied across different sectors and sizes.

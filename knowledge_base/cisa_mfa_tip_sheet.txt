@@ -1,0 +1,15 @@
+Title: Secure Our World: MFA Tip Sheet
+Publisher: CISA
+Topic: Multifactor authentication
+Source URL: https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-MFA-Tip-Sheet.pdf
+Content type: summary (paraphrased key points, not verbatim)
+License: Public domain (US Government work)
+Date retrieved: 2026-11-22
+Note: Source URL was supplied by the author and could not be fetched from this environment; open it once to confirm before submission.
+----------------------------------------
+
+An added account sign-in check
+
+Multifactor authentication adds a separate sign-in check beyond a password. For example, the second check may come from an authenticator app or a security key. A stolen password is then insufficient to complete sign-in by itself. Enable MFA for accounts and services that offer it, including email, financial accounts, and work or school accounts.
+
+Choose stronger options, such as a security key, where supported. A sign-in approval prompt can correspond to a real attempt to access an account, so approve it only when you initiated the sign-in. MFA settings are often available under an account's security options.
