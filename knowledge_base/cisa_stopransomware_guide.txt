@@ -1,0 +1,15 @@
+Title: #StopRansomware Guide
+Publisher: CISA
+Topic: Ransomware defense
+Source URL: https://www.cisa.gov/sites/default/files/2025-03/StopRansomware-Guide%20508.pdf
+Content type: summary (paraphrased key points, not verbatim)
+License: Public domain (US Government work)
+Date retrieved: 2026-11-22
+Note: Source URL was supplied by the author and could not be fetched from this environment; open it once to confirm before submission.
+----------------------------------------
+
+Backups, isolation, and recovery
+
+Ransomware disrupts access to systems or data, and some incidents also involve data theft and extortion. Prepare by maintaining encrypted offline backups of critical data and regularly testing restoration. Keep an incident response plan and ensure the team can access it during an outage.
+
+If ransomware is suspected, coordinate with the incident response team and isolate affected systems from the network as soon as practical. Preserve relevant evidence and investigate the scope of the compromise before restoring services. Rebuild and restore in priority order from known-good backups.

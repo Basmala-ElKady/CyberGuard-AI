@@ -1,0 +1,15 @@
+Title: Secure Our World: Phishing Tip Sheet
+Publisher: CISA
+Topic: Phishing awareness
+Source URL: https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-Phishing-Tip-Sheet.pdf
+Content type: summary (paraphrased key points, not verbatim)
+License: Public domain (US Government work)
+Date retrieved: 2026-11-22
+Note: Source URL was supplied by the author and could not be fetched from this environment; open it once to confirm before submission.
+----------------------------------------
+
+Recognize, report, and delete suspicious messages
+
+Phishing messages try to make people open an unsafe attachment, follow a misleading link, or disclose sensitive information. Watch for urgency, unusual sender details, unexpected requests for personal or financial information, and links or attachments that you did not expect.
+
+If the message could be legitimate, verify it through a known contact method or by opening the official site independently. Avoid replying, following links, or opening attachments in the suspicious message. Report it with the mail client's reporting feature or the organization's approved channel, then delete it.

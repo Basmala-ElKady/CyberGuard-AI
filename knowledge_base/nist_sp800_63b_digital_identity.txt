@@ -1,0 +1,15 @@
+Title: Digital Identity Guidelines: Authentication and Authenticator Management (SP 800-63B-4)
+Publisher: NIST
+Topic: Digital identity
+Source URL: https://pages.nist.gov/800-63-4/sp800-63b.html
+Content type: summary (paraphrased key points, not verbatim)
+License: Public domain (US Government work)
+Date retrieved: 2026-11-22
+Note: Source URL was supplied by the author and could not be fetched from this environment; open it once to confirm before submission.
+----------------------------------------
+
+Password policy and authentication assurance
+
+NIST SP 800-63B-4 describes authenticator requirements across authentication assurance levels. It requires a minimum of 15 characters when a password is used as the only authentication factor. A password used as part of MFA may be shorter, with a minimum of eight characters. Compare proposed passwords against common, predictable, or compromised values and apply rate limits.
+
+NIST advises against routine password changes and composition rules. Require a change when compromise is suspected or known. Passwords and manually entered one-time codes do not provide phishing resistance. Choose a phishing-resistant authenticator when the assurance requirements call for it.

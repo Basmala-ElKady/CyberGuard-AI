@@ -1,0 +1,15 @@
+Title: Secure Our World: Software Updates Tip Sheet
+Publisher: CISA
+Topic: Software updates
+Source URL: https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-Software-Updates-Tip-Sheet.pdf
+Content type: summary (paraphrased key points, not verbatim)
+License: Public domain (US Government work)
+Date retrieved: 2026-11-22
+Note: Source URL was supplied by the author and could not be fetched from this environment; open it once to confirm before submission.
+----------------------------------------
+
+Apply security fixes promptly
+
+Software updates often repair security weaknesses in operating systems, browsers, applications, and other devices. Enable automatic updates where supported. For equipment that requires manual updates, watch for official notices and install fixes promptly. A pending restart can be necessary to finish applying an update.
+
+Use built-in update settings, the official app store, or another trusted vendor channel. Treat unsolicited update links and pop-ups with caution. Manage updates for devices that are easy to overlook, such as routers and other connected equipment, as well as phones and computers.
