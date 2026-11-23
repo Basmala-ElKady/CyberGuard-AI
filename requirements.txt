@@ -1,7 +1,5 @@
-﻿streamlit
-numpy
-pandas
-sentence-transformers
-pypdf
-python-dotenv
-openai
+numpy==2.2.6
+sentence-transformers==5.1.2
+streamlit==1.52.2
+pandas==2.3.3
+python-dotenv==1.2.1
