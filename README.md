@@ -11,7 +11,7 @@ Help students, beginner developers, and general users understand cybersecurity t
 - Sentence Transformers
 - NumPy
 - Pretrained Instruct LLM
-- Hugging Face or compatible API
+- Groq API
 
 ## RAG Pipeline
 1. Load cybersecurity documents.
@@ -43,12 +43,18 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-Copy `.env.example` to `.env` and configure the required API credentials.
+Copy `.env.example` to `.env` and set `GROQ_API_KEY` to your Groq API key.
+`GROQ_MODEL` is optional and defaults to `openai/gpt-oss-120b`.
 
 ## Run
 ```bash
 streamlit run app.py
 ```
+
+Ask a cybersecurity question in the chat to see an answer, the retrieved sources,
+and their cosine similarity scores when available. The first question may take
+longer while the app downloads the embedding model if needed and computes the
+knowledge base embeddings.
 
 ## Evaluation
 Use the same 10+ questions in two experiments:
