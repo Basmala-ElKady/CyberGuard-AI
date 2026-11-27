@@ -45,6 +45,8 @@ pip install -r requirements.txt
 
 Copy `.env.example` to `.env` and set `GROQ_API_KEY` to your Groq API key.
 `GROQ_MODEL` is optional and defaults to `openai/gpt-oss-120b`.
+Each teammate should configure their local `.env`. If the team uses a shared
+key, retrieve it from the team's secret manager. Keep placeholders in `.env.example`.
 
 ## Run
 ```bash
