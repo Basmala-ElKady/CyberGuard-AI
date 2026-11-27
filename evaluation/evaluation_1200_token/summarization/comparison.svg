@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="480" viewBox="0 0 820 480">
+<rect width="100%" height="100%" fill="white"/>
+<text x="410" y="32" text-anchor="middle" font-family="Arial" font-size="20">CyberGuard AI evaluation (n=12 questions)</text>
+<line x1="100" y1="370.0" x2="750" y2="370.0" stroke="#ddd"/>
+<text x="85" y="375.0" text-anchor="end" font-family="Arial" font-size="13">0</text>
+<line x1="100" y1="310.0" x2="750" y2="310.0" stroke="#ddd"/>
+<text x="85" y="315.0" text-anchor="end" font-family="Arial" font-size="13">1</text>
+<line x1="100" y1="250.0" x2="750" y2="250.0" stroke="#ddd"/>
+<text x="85" y="255.0" text-anchor="end" font-family="Arial" font-size="13">2</text>
+<line x1="100" y1="190.0" x2="750" y2="190.0" stroke="#ddd"/>
+<text x="85" y="195.0" text-anchor="end" font-family="Arial" font-size="13">3</text>
+<line x1="100" y1="130.0" x2="750" y2="130.0" stroke="#ddd"/>
+<text x="85" y="135.0" text-anchor="end" font-family="Arial" font-size="13">4</text>
+<line x1="100" y1="70.0" x2="750" y2="70.0" stroke="#ddd"/>
+<text x="85" y="75.0" text-anchor="end" font-family="Arial" font-size="13">5</text>
+<rect x="161.3" y="70.0" width="40" height="300.0" fill="#3977b8"/>
+<text x="181.3" y="63.0" text-anchor="middle" font-family="Arial" font-size="12">5.00</text>
+<rect x="215.3" y="70.0" width="40" height="300.0" fill="#ed8a35"/>
+<text x="235.3" y="63.0" text-anchor="middle" font-family="Arial" font-size="12">5.00</text>
+<text x="208.3" y="398" text-anchor="middle" font-family="Arial" font-size="15">Relevance</text>
+<rect x="378.0" y="120.0" width="40" height="250.0" fill="#3977b8"/>
+<text x="398.0" y="113.0" text-anchor="middle" font-family="Arial" font-size="12">4.17</text>
+<rect x="432.0" y="120.0" width="40" height="250.0" fill="#ed8a35"/>
+<text x="452.0" y="113.0" text-anchor="middle" font-family="Arial" font-size="12">4.17</text>
+<text x="425.0" y="398" text-anchor="middle" font-family="Arial" font-size="15">Correctness</text>
+<rect x="594.7" y="115.0" width="40" height="255.0" fill="#3977b8"/>
+<text x="614.7" y="108.0" text-anchor="middle" font-family="Arial" font-size="12">4.25</text>
+<rect x="648.7" y="100.0" width="40" height="270.0" fill="#ed8a35"/>
+<text x="668.7" y="93.0" text-anchor="middle" font-family="Arial" font-size="12">4.50</text>
+<text x="641.7" y="398" text-anchor="middle" font-family="Arial" font-size="15">Completeness</text>
+<rect x="250" y="425" width="16" height="16" fill="#3977b8"/>
+<text x="273" y="438" font-family="Arial" font-size="14">A: LLM without RAG</text>
+<rect x="470" y="425" width="16" height="16" fill="#ed8a35"/>
+<text x="493" y="438" font-family="Arial" font-size="14">B: LLM with RAG</text>
+</svg>

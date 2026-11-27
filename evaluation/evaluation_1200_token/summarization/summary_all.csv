@@ -1,0 +1,9 @@
+experiment,metric,mean_score,question_count
+LLM without RAG,relevance,5.00,12
+LLM without RAG,correctness,4.17,12
+LLM without RAG,completeness,4.25,12
+LLM without RAG,overall,4.47,12
+LLM with RAG,relevance,5.00,12
+LLM with RAG,correctness,4.17,12
+LLM with RAG,completeness,4.50,12
+LLM with RAG,overall,4.56,12

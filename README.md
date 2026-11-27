@@ -57,9 +57,35 @@ longer while the app downloads the embedding model if needed and computes the
 knowledge base embeddings.
 
 ## Evaluation
-Use the same 10+ questions in two experiments:
-- LLM without RAG.
-- LLM with RAG.
+The paired evaluation uses the same questions and configured LLM in two conditions:
 
-Evaluate relevance, correctness, and completeness. Report actual results only.
+- Experiment A: LLM without retrieved context.
+- Experiment B: LLM with retrieved context.
+
+Answers are scored from 1 to 5 for relevance, correctness, and completeness.
+Recorded answers, per-question scores, and evaluator notes are in
+[`evaluation/results.csv`](evaluation/results.csv). The full-set averages are
+in [`evaluation/summary.csv`](evaluation/summary.csv), with the full comparison
+chart at [`evaluation/comparison.svg`](evaluation/comparison.svg).
+
+The current results contain 12 questions: 11 in-scope cybersecurity questions
+and one out-of-scope question. Scope-specific summaries are calculated directly
+from the recorded score columns; this command does not call the LLM or modify
+answers or scores:
+
+```bash
+python evaluation/summarize_scopes.py
+```
+
+It writes the recomputed all-question summary to
+[`evaluation/summary_all.csv`](evaluation/summary_all.csv), the 11-question
+in-scope summary to [`evaluation/summary_in_scope.csv`](evaluation/summary_in_scope.csv),
+the out-of-scope summary to
+[`evaluation/summary_out_of_scope.csv`](evaluation/summary_out_of_scope.csv),
+and the in-scope comparison chart to
+[`evaluation/comparison_in_scope.svg`](evaluation/comparison_in_scope.svg).
+The command preserves the existing `results.csv`, `summary.csv`, and
+`comparison.svg` files. See [`evaluation/audit_report.md`](evaluation/audit_report.md)
+for the methodology, retrieval audit, and interpretation of the full and
+scope-specific results.
 
