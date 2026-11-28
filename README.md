@@ -61,64 +61,7 @@ The current implementation uses in-memory NumPy arrays for embeddings and simila
 
 ### 3.1 Architecture Diagram
 
-```mermaid
-flowchart TB
-    subgraph STARTUP["A. KNOWLEDGE-BASE LOADING AND PREPARATION"]
-        direction TB
-        TXT["Cybersecurity TXT documents"]
-        MANIFEST["source_manifest.csv<br/>Document metadata and source information"]
-        LOADER["data_loader.py<br/>Load and validate documents"]
-        CHUNKER["chunking.py<br/>Clean, normalize, and split text"]
-        CHUNKS["Chunk records<br/>Text, metadata, and position"]
-        DOC_EMBED["embeddings.py<br/>Encode each chunk with all-MiniLM-L6-v2"]
-        RECORDS["Chunk records available to retrieval"]
-        MATRIX["Document embedding matrix<br/>384-dimensional vectors"]
-
-        TXT --> LOADER
-        MANIFEST --> LOADER
-        LOADER --> CHUNKER
-        CHUNKER --> CHUNKS
-        CHUNKS --> RECORDS
-        CHUNKS --> DOC_EMBED
-        DOC_EMBED --> MATRIX
-    end
-
-    subgraph QUERY["B. USER QUERY AND ANSWER GENERATION"]
-        direction TB
-        USER["User"]
-        UI["Streamlit interface<br/>app.py"]
-        PIPELINE["RAG pipeline<br/>rag_pipeline.py"]
-        QUESTION["User question"]
-        QUERY_EMBED["Query embedding<br/>Same embedding model"]
-        SIMILARITY["Cosine similarity<br/>similarity.py / NumPy"]
-        RETRIEVAL["Top-K retrieval<br/>retrieval.py / K = 3"]
-        CONTEXT["Retrieved context<br/>Selected chunk text, source metadata, and scores"]
-        PROMPT["Prompt construction<br/>Question + context + system instructions"]
-        CLIENT["LLM client<br/>llm_client.py"]
-        GROQ["Groq API"]
-        ANSWER["Generated answer"]
-        RESULT["Answer + retrieved sources"]
-
-        USER --> UI
-        UI --> PIPELINE
-        PIPELINE --> QUESTION
-        QUESTION --> QUERY_EMBED
-        QUERY_EMBED --> SIMILARITY
-        SIMILARITY --> RETRIEVAL
-        RETRIEVAL --> CONTEXT
-        QUESTION --> PROMPT
-        CONTEXT --> PROMPT
-        PROMPT --> CLIENT
-        CLIENT --> GROQ
-        GROQ --> ANSWER
-        ANSWER --> RESULT
-        CONTEXT --> RESULT
-        RESULT --> UI
-    end
-
-    MATRIX --> SIMILARITY
-    RECORDS --> RETRIEVAL
-```
+<img width="1800" height="1120" alt="CyberGuard_AI_Architecture" src="https://github.com/user-attachments/assets/d2b73595-f966-4295-a12f-46ed511b7016" />
 
 ### 3.2 Knowledge-Base Preparation
 
