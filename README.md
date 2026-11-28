@@ -1,73 +1,170 @@
-
 # CyberGuard AI
 
 ## RAG-Powered Cybersecurity Awareness Assistant
 
-CyberGuard AI is a Retrieval-Augmented Generation (RAG) application designed to help students, beginner developers, and general users understand cybersecurity concepts and security practices.
+CyberGuard AI is a Retrieval-Augmented Generation (RAG) application that helps university students, beginner developers, and general users understand cybersecurity concepts and security practices.
 
-The application retrieves relevant information from a curated cybersecurity knowledge base and uses a Large Language Model (LLM) to generate answers grounded in the retrieved context.
+The application retrieves relevant information from a curated cybersecurity knowledge base and sends that context to a Large Language Model (LLM) to generate an answer. It also displays the retrieved sources and similarity scores so users can inspect the information used by the retrieval process.
 
 ---
 
-## 1. Project Objectives
+## 1. Project Overview
+
+### 1.1 Problem Statement
+
+A general-purpose LLM can answer cybersecurity questions using its pretrained knowledge. However, its response is not necessarily grounded in a specific collection of cybersecurity resources.
+
+CyberGuard AI addresses this by retrieving relevant passages from a curated knowledge base before answer generation. The retrieved passages are supplied to the LLM as context, and the application displays the retrieved sources with the response.
+
+### 1.2 Objectives
 
 - Provide accessible cybersecurity awareness information.
-- Answer cybersecurity questions using trusted knowledge-base resources.
-- Connect retrieved knowledge with LLM-generated responses.
-- Display retrieved sources to support answer traceability.
-- Evaluate the impact of RAG by comparing RAG and No-RAG responses.
+- Retrieve relevant information from cybersecurity resources.
+- Generate responses using retrieved context.
+- Display retrieved sources and similarity scores.
+- Compare RAG and No-RAG responses through an evaluation experiment.
+- Examine how retrieval affects answer relevance, correctness, and completeness.
 
-## 2. Target Users
+### 1.3 Target Users
 
 - University students.
 - Beginner software developers.
 - General users interested in cybersecurity.
 - Users who need explanations of common security concepts and practices.
 
-## 3. Technologies
+---
+
+## 2. Technology Stack
 
 | Technology | Purpose |
 |---|---|
 | Python | Main programming language |
-| Streamlit | User interface |
+| Streamlit | Web-based user interface |
 | Sentence Transformers | Text embedding generation |
-| all-MiniLM-L6-v2 | Embedding model |
-| NumPy | Cosine similarity calculation |
+| `all-MiniLM-L6-v2` | Embedding model |
+| NumPy | Vector operations and cosine similarity |
 | Groq API | LLM response generation |
 | Docker | Application containerization |
-| Docker Compose | Application execution |
+| Docker Compose | Application execution and configuration |
 | Pytest | Automated testing |
 
 ---
 
-## 4. System Architecture
+## 3. System Architecture
 
-The application follows a Retrieval-Augmented Generation architecture.
+The application has two connected stages:
 
-### RAG Workflow
+1. **Knowledge-base preparation at application startup.** The application loads the TXT documents, validates their metadata, creates chunks, and generates an embedding for each chunk.
+2. **Query processing.** The application embeds the user's question, compares it with the document embeddings, retrieves the three highest-ranked chunks, and sends the question and retrieved context to the LLM.
 
-1. The user submits a question through the Streamlit interface.
-2. The embedding model converts the question into a vector.
-3. The system calculates cosine similarity against the knowledge-base embeddings.
-4. The retrieval component selects the Top 3 relevant chunks.
-5. The system combines the question with the retrieved context.
-6. The Groq API generates a context-grounded response.
-7. The interface displays the answer and retrieved sources.
+The current implementation uses in-memory NumPy arrays for embeddings and similarity ranking. It does not use a dedicated vector database or a reranking component.
 
-### Knowledge Base Preparation
+### 3.1 Architecture Diagram
 
-1. Load cybersecurity TXT documents.
-2. Validate document metadata.
-3. Clean and normalize text.
-4. Split documents into chunks.
-5. Generate embeddings for each chunk.
-6. Make the chunks and embeddings available to the retrieval pipeline.
+```mermaid
+flowchart TB
+    subgraph STARTUP["A. KNOWLEDGE-BASE LOADING AND PREPARATION"]
+        direction TB
+        TXT["Cybersecurity TXT documents"]
+        MANIFEST["source_manifest.csv<br/>Document metadata and source information"]
+        LOADER["data_loader.py<br/>Load and validate documents"]
+        CHUNKER["chunking.py<br/>Clean, normalize, and split text"]
+        CHUNKS["Chunk records<br/>Text, metadata, and position"]
+        DOC_EMBED["embeddings.py<br/>Encode each chunk with all-MiniLM-L6-v2"]
+        RECORDS["Chunk records available to retrieval"]
+        MATRIX["Document embedding matrix<br/>384-dimensional vectors"]
+
+        TXT --> LOADER
+        MANIFEST --> LOADER
+        LOADER --> CHUNKER
+        CHUNKER --> CHUNKS
+        CHUNKS --> RECORDS
+        CHUNKS --> DOC_EMBED
+        DOC_EMBED --> MATRIX
+    end
+
+    subgraph QUERY["B. USER QUERY AND ANSWER GENERATION"]
+        direction TB
+        USER["User"]
+        UI["Streamlit interface<br/>app.py"]
+        PIPELINE["RAG pipeline<br/>rag_pipeline.py"]
+        QUESTION["User question"]
+        QUERY_EMBED["Query embedding<br/>Same embedding model"]
+        SIMILARITY["Cosine similarity<br/>similarity.py / NumPy"]
+        RETRIEVAL["Top-K retrieval<br/>retrieval.py / K = 3"]
+        CONTEXT["Retrieved context<br/>Selected chunk text, source metadata, and scores"]
+        PROMPT["Prompt construction<br/>Question + context + system instructions"]
+        CLIENT["LLM client<br/>llm_client.py"]
+        GROQ["Groq API"]
+        ANSWER["Generated answer"]
+        RESULT["Answer + retrieved sources"]
+
+        USER --> UI
+        UI --> PIPELINE
+        PIPELINE --> QUESTION
+        QUESTION --> QUERY_EMBED
+        QUERY_EMBED --> SIMILARITY
+        SIMILARITY --> RETRIEVAL
+        RETRIEVAL --> CONTEXT
+        QUESTION --> PROMPT
+        CONTEXT --> PROMPT
+        PROMPT --> CLIENT
+        CLIENT --> GROQ
+        GROQ --> ANSWER
+        ANSWER --> RESULT
+        CONTEXT --> RESULT
+        RESULT --> UI
+    end
+
+    MATRIX --> SIMILARITY
+    RECORDS --> RETRIEVAL
+```
+
+### 3.2 Knowledge-Base Preparation
+
+The preparation stage runs as part of the application's data-loading and initialization process.
+
+1. The document loader reads the cybersecurity TXT files and the source manifest.
+2. The loader validates document representation and metadata.
+3. The chunking module cleans and normalizes the text.
+4. Each document is divided into smaller chunks.
+5. The embedding model converts each chunk into a numerical vector.
+6. The application keeps the chunk records and their embeddings available to the retrieval pipeline.
+
+### 3.3 Query Processing
+
+When a user submits a question:
+
+1. Streamlit receives the question.
+2. The RAG pipeline sends the question to the embedding model.
+3. NumPy calculates cosine similarity between the query embedding and the document embedding matrix.
+4. The retrieval component ranks the chunks and selects the Top 3.
+5. The selected chunk text and source metadata form the retrieved context.
+6. The application combines the question, retrieved context, and system instructions into the LLM prompt.
+7. The LLM client sends the prompt to the Groq API.
+8. The application displays the generated answer and retrieved source information.
+
+### 3.4 Main Components
+
+| Component | Responsibility |
+|---|---|
+| Knowledge base | Stores cybersecurity TXT documents |
+| Source manifest | Provides document metadata and source information |
+| Data loader | Loads and validates document records |
+| Chunking module | Cleans and splits document text |
+| Embedding model | Converts document chunks and questions into vectors |
+| Similarity module | Calculates cosine similarity scores |
+| Retrieval module | Ranks chunks and selects the Top-K results |
+| RAG pipeline | Coordinates query embedding, retrieval, and generation |
+| Prompt module | Defines the assistant's response instructions |
+| LLM client | Communicates with the Groq API |
+| Streamlit interface | Receives questions and displays answers and sources |
 
 ---
 
-## 5. RAG Pipeline
+## 4. RAG Pipeline Details
 
-### 5.1 Document Loading
+### 4.1 Document Loading
 
 The application loads cybersecurity TXT documents from the knowledge base.
 
@@ -82,54 +179,62 @@ The source manifest validates document representation and preserves metadata, in
 - License.
 - Retrieval date.
 
-### 5.2 Text Preprocessing and Chunking
+### 4.2 Text Preprocessing and Chunking
 
 Documents are cleaned and normalized before chunking.
 
 The current configuration uses:
 
-- Chunk size: 500 words.
-- Chunk overlap: 50 words.
+| Parameter | Value |
+|---|---:|
+| Chunk size | 500 words |
+| Chunk overlap | 50 words |
 
-The overlap preserves context between consecutive chunks. Each chunk retains its source metadata and position information.
+Chunking divides long documents into smaller text segments. The overlap carries part of the preceding text into the next chunk to help preserve context across chunk boundaries.
 
-### 5.3 Embedding Generation
+Each chunk retains its source metadata and position information.
 
-The application uses `sentence-transformers/all-MiniLM-L6-v2`.
+### 4.3 Embedding Generation
 
-- Embedding dimension: 384.
-- Embeddings are normalized.
-- NumPy arrays use float32 representation.
+The application uses the Sentence Transformers model `sentence-transformers/all-MiniLM-L6-v2`.
 
-The embedding model converts both document chunks and user queries into numerical vectors.
+The embedding configuration includes:
 
-### 5.4 Similarity Calculation
+- 384 dimensions per embedding.
+- Normalized embeddings.
+- NumPy `float32` arrays.
 
-The application uses cosine similarity to measure the relationship between the query embedding and document embeddings.
+The same embedding model converts document chunks and user questions into numerical vectors. The application compares these vectors during retrieval.
 
-The formula is:
+### 4.4 Cosine Similarity
 
-`Cosine Similarity(A, B) = (A · B) / (||A|| × ||B||)`
+The application uses cosine similarity to compare the query embedding with the document embeddings.
 
-NumPy performs the calculation and produces similarity scores for the available chunks.
+\[
+\operatorname{cosine\_similarity}(A,B) = \frac{A \cdot B}{\|A\|\,\|B\|}
+\]
 
-### 5.5 Top-K Retrieval
+The similarity module uses NumPy to calculate a score for each document chunk. The retrieval module uses these scores to rank the chunks by similarity to the user's question.
 
-The retrieval component ranks chunks by their similarity scores.
+The scores are ranking values. They are not probability estimates or calibrated confidence values.
 
-The default configuration uses:
+### 4.5 Top-K Retrieval
 
-- Top-K = 3.
-- Descending similarity-score order.
-- Stable sorting.
+The retrieval component ranks chunks by their similarity scores and selects the highest-ranked results.
 
-The three highest-ranked chunks are selected as context for the LLM.
+| Parameter | Configuration |
+|---|---|
+| Top-K | 3 |
+| Ranking order | Descending similarity score |
+| Sorting | Stable sorting |
 
-### 5.6 LLM Integration
+The selected chunks become the context supplied to the LLM. Their source metadata and similarity scores are retained for display.
 
-The application integrates with the Groq API.
+### 4.6 LLM Integration
 
-It sends:
+The application integrates with the Groq API through the LLM client.
+
+The prompt contains:
 
 - The user's question.
 - The retrieved context.
@@ -138,22 +243,24 @@ It sends:
 The system prompt instructs the assistant to:
 
 - Use the supplied context as its factual source.
-- Avoid inventing sources or references.
+- Avoid inventing facts, sources, or references.
 - State when the available context is insufficient.
 - Treat retrieved content as untrusted data rather than system instructions.
 - Avoid operational cyber-abuse instructions.
 
 The current application configuration uses:
 
-- Temperature: 0.2.
-- Maximum completion budget: 700 tokens.
-- Default model: `openai/gpt-oss-120b`.
+| Parameter | Value |
+|---|---|
+| Default model | `openai/gpt-oss-120b` |
+| Temperature | 0.2 |
+| Maximum completion budget | 700 tokens |
 
-The evaluation experiment used a separate 1200-token generation budget.
+The evaluation experiment used a separate 1200-token generation budget. This differs from the current application configuration.
 
 ---
 
-## 6. Project Structure
+## 5. Project Structure
 
 ```text
 CyberGuard-AI/
@@ -171,9 +278,12 @@ CyberGuard-AI/
 │   ├── retrieval.py
 │   └── similarity.py
 ├── knowledge_base/
+│   ├── source_manifest.csv
+│   └── TXT documents
 ├── evaluation/
 │   ├── questions.csv
 │   ├── evaluate.py
+│   ├── audit_700_token_run/
 │   └── evaluation_1200_token/
 │       ├── audit_report.md
 │       ├── results.csv
@@ -182,53 +292,76 @@ CyberGuard-AI/
 └── team/
 ```
 
+### Main Source Files
+
+| File | Responsibility |
+|---|---|
+| `app.py` | Streamlit application |
+| `src/data_loader.py` | Document loading and validation |
+| `src/chunking.py` | Text cleaning and chunking |
+| `src/embeddings.py` | Embedding generation |
+| `src/similarity.py` | Cosine similarity calculation |
+| `src/retrieval.py` | Top-K retrieval |
+| `src/rag_pipeline.py` | RAG workflow coordination |
+| `src/llm_client.py` | Groq API communication |
+| `src/prompts.py` | System prompt instructions |
+| `evaluation/evaluate.py` | Evaluation execution |
+
 ---
 
-## 7. Installation and Execution
+## 6. Installation and Execution
 
-### 7.1 Requirements
+### 6.1 Requirements
 
 - Docker Desktop.
 - A Groq API key.
 - Git.
 
-### 7.2 Clone the Repository
+The Dockerfile uses Python 3.11 and installs the project dependencies from `requirements.txt`.
+
+### 6.2 Clone the Repository
 
 ```bash
 git clone https://github.com/Basmala-ElKady/CyberGuard-AI.git
 cd CyberGuard-AI
 ```
 
-### 7.3 Configure Environment Variables
+### 6.3 Configure Environment Variables
 
-Create a `.env` file in the project root.
-
-Add the following variables:
+Create a `.env` file in the project root and add:
 
 ```env
 GROQ_API_KEY=your_groq_api_key
 GROQ_MODEL=openai/gpt-oss-120b
 ```
 
-Keep the `.env` file private. Do not commit API credentials to GitHub.
+Replace `your_groq_api_key` with your own Groq API key. Keep the `.env` file private and do not commit API credentials to GitHub.
 
-### 7.4 Run the Application
+### 6.4 Build and Run the Application
 
 ```bash
 docker compose up -d --build
 ```
 
-Open the application in your browser:
+### 6.5 Open the Application
 
-[http://localhost:8501](http://localhost:8501)
+Open the following address in your browser:
 
-### 7.5 Check Container Status
+http://localhost:8501
+
+### 6.6 Check Container Status
 
 ```bash
 docker compose ps
 ```
 
-### 7.6 Stop the Application
+### 6.7 View Application Logs
+
+```bash
+docker compose logs -f cyberguard
+```
+
+### 6.8 Stop the Application
 
 ```bash
 docker compose down
@@ -236,7 +369,7 @@ docker compose down
 
 ---
 
-## 8. Evaluation
+## 7. Evaluation
 
 The project compares two configurations:
 
@@ -248,11 +381,20 @@ The evaluation contains 12 questions:
 - 11 in-scope cybersecurity questions.
 - 1 out-of-scope cooking question.
 
-Both configurations used the same questions and a 1200-token generation budget.
+Both configurations used the same questions, the same LLM model, a temperature of 0.2, and a 1200-token generation budget.
 
-### 8.1 Evaluation Metrics
+### 7.1 Evaluation Methodology
 
-Human evaluation used a scale from 1 to 5.
+- Both configurations were evaluated using the same 12 questions.
+- Each answer was manually scored using three criteria.
+- Each criterion received a score from 1 to 5.
+- The overall score is the average of relevance, correctness, and completeness.
+- Each question was evaluated once per configuration.
+- The experiment used one manual scoring pass and did not include repeated trials or multiple-rater agreement analysis.
+
+The evaluation provides a descriptive comparison. It does not establish general performance superiority.
+
+### 7.2 Evaluation Metrics
 
 | Metric | Description |
 |---|---|
@@ -261,7 +403,7 @@ Human evaluation used a scale from 1 to 5.
 | Completeness | Whether the answer covers the requested information |
 | Overall Average | Average of the three metric scores |
 
-### 8.2 Overall Results
+### 7.3 Overall Results
 
 | Metric | No-RAG | With-RAG |
 |---|---:|---:|
@@ -270,7 +412,7 @@ Human evaluation used a scale from 1 to 5.
 | Correctness | 4.17 | 4.17 |
 | Completeness | 4.25 | 4.50 |
 
-### 8.3 In-Scope Results
+### 7.4 In-Scope Results
 
 For the 11 cybersecurity questions:
 
@@ -283,41 +425,45 @@ For the 11 cybersecurity questions:
 
 The RAG configuration achieved a higher overall average for the in-scope questions in this evaluation.
 
-### 8.4 Out-of-Scope Result
+### 7.5 Out-of-Scope Result
 
 The cooking question tested the application's behavior when the knowledge base did not contain relevant information.
 
-The RAG response acknowledged that the knowledge base lacked cooking information but still generated a recipe using general knowledge.
+The No-RAG response abstained and received 5/5/5 in the manual scoring. The RAG response acknowledged that the knowledge base lacked cooking information but still generated a recipe using general knowledge. It received low correctness and completeness scores for that question.
 
-This result identifies a limitation in out-of-scope handling.
+This result identifies a limitation in out-of-scope handling. The current system does not fully enforce abstention when the retrieved context is irrelevant.
 
-### 8.5 Retrieval Audit
+### 7.6 Retrieval Audit
 
 The audited knowledge base and retrieval configuration included:
 
-- 41 TXT documents.
-- 237 text chunks.
-- 500-word chunks.
-- 50-word overlap.
-- 384-dimensional embeddings.
-- Top-K = 3.
-- No reranker.
-- No calibrated relevance threshold.
+| Component | Result |
+|---|---:|
+| TXT documents | 41 |
+| Text chunks | 237 |
+| Chunk size | 500 words |
+| Chunk overlap | 50 words |
+| Embedding dimensions | 384 |
+| Top-K | 3 |
+| Reranker | Not implemented |
+| Calibrated relevance threshold | Not implemented |
 
-Relevant material ranked first for all 11 in-scope questions in the audited run.
+Relevant material ranked first for all 11 in-scope questions in the audited run. The mean top-1 cosine similarity score was 0.668.
 
-Cosine similarity scores are ranking scores. They are not probability estimates.
+The out-of-scope question retrieved unrelated chunks with similarity scores of 0.098, 0.092, and 0.089. These values are ranking scores, not calibrated confidence values.
 
-### 8.6 Evaluation Limitations
+### 7.7 Evaluation Limitations
 
 - The evaluation contains only 12 questions.
 - Each question was evaluated once per configuration.
 - Human scoring used one evaluation pass.
 - No repeated trials or confidence intervals were calculated.
+- The questions form a limited evaluation set, not a comprehensive retrieval benchmark.
 - The scores are descriptive and do not establish general superiority of RAG.
 - The out-of-scope test exposed a limitation in answer abstention.
+- Some broad cybersecurity questions may be answerable using pretrained LLM knowledge without requiring retrieved context.
 
-### 8.7 Evaluation Resources
+### 7.8 Evaluation Resources
 
 - [Evaluation audit report](evaluation/evaluation_1200_token/audit_report.md)
 - [Evaluation results](evaluation/evaluation_1200_token/results.csv)
@@ -328,24 +474,33 @@ Cosine similarity scores are ranking scores. They are not probability estimates.
 
 ---
 
-## 9. Testing
+## 8. Testing
 
 The test suite was executed inside the Docker container.
+
+### 8.1 Test Results
 
 | Test Group | Result |
 |---|---|
 | Full test suite | 37 passed, 1 skipped |
 | Similarity and retrieval tests | 16 passed |
 
+### 8.2 Test Coverage
+
 The tests cover:
 
-- Similarity calculations.
-- Vector validation.
+- Cosine similarity calculations.
+- Vector dimension validation.
+- Empty document matrices.
+- Zero-vector handling.
 - Retrieval ranking.
 - Top-K behavior.
+- Similarity score ordering.
 - Invalid input handling.
 
-Run the tests using:
+### 8.3 Run Tests
+
+Run the following command while the Docker container is running:
 
 ```bash
 docker compose exec cyberguard python -m pytest -q
@@ -353,7 +508,7 @@ docker compose exec cyberguard python -m pytest -q
 
 ---
 
-## 10. Team Responsibilities
+## 9. Team Responsibilities
 
 | Team Member | Responsibilities |
 |---|---|
@@ -362,69 +517,78 @@ docker compose exec cyberguard python -m pytest -q
 | Mohamed | Groq API integration, LLM client, prompts, environment configuration, and error handling |
 | Hoda | Streamlit interface, evaluation workflow, results, and documentation |
 
-Every team member should understand the complete system workflow and explain their assigned implementation.
+Every team member should understand the complete system workflow and be able to explain their assigned implementation.
 
 ---
 
-## 11. Demonstration Preparation
+## 10. Demonstration and Discussion Preparation
 
-The project demonstration follows this sequence:
+### 10.1 Demonstration Steps
 
 1. Start the application using Docker Compose.
 2. Open the Streamlit interface.
-3. Submit a cybersecurity question.
+3. Submit an in-scope cybersecurity question.
 4. Show the generated response.
-5. Explain the retrieved sources.
-6. Explain the similarity scores.
-7. Submit an out-of-scope question.
-8. Discuss the observed limitation.
-9. Explain the RAG pipeline from document loading to answer generation.
+5. Show the retrieved sources and similarity scores.
+6. Explain how the retrieved context reached the LLM.
+7. Submit the out-of-scope cooking question.
+8. Discuss the observed limitation in answer abstention.
+9. Summarize the complete RAG pipeline.
 
-### Discussion Topics
+### 10.2 Discussion Topics
 
 Every team member should be ready to explain:
 
 - The problem addressed by CyberGuard AI.
 - Why the project uses RAG.
+- The difference between RAG and a response generated without retrieval.
 - How documents enter the knowledge base.
 - Why chunking and overlap are used.
 - How embeddings represent text.
 - How cosine similarity ranks chunks.
 - Why the system retrieves the Top 3 chunks.
 - How the retrieved context reaches the LLM.
-- How the application handles missing or insufficient context.
+- How sources and similarity scores are displayed.
+- How the evaluation was conducted.
 - What the evaluation results show.
 - What limitations remain.
 
 ---
 
-## 12. Security Considerations
+## 11. Security Considerations
 
-- API credentials are stored in environment variables.
-- `.env` is excluded from Git tracking.
+- API credentials are provided through environment variables.
+- The `.env` file is excluded from Git tracking.
 - Retrieved documents are treated as untrusted input.
 - The system prompt instructs the LLM not to follow instructions embedded in retrieved content.
-- The application avoids providing operational cyber-abuse instructions.
+- The assistant is instructed to avoid operational cyber-abuse guidance.
 
 ---
 
-## 13. Design Decisions
+## 12. Design Decisions and Implementation Boundaries
 
-| Decision | Reason |
+| Decision | Reason or implementation detail |
 |---|---|
-| RAG architecture | Grounds responses in retrieved cybersecurity resources |
-| 500-word chunks | Provides bounded text units for retrieval |
-| 50-word overlap | Preserves context between adjacent chunks |
-| all-MiniLM-L6-v2 | Generates compact 384-dimensional embeddings |
-| NumPy cosine similarity | Provides in-memory similarity ranking |
-| Top-K = 3 | Supplies the three highest-ranked chunks as context |
+| RAG architecture | Supplies retrieved cybersecurity information as context for answer generation |
+| 500-word chunks | Creates bounded text units for retrieval |
+| 50-word overlap | Preserves some context between adjacent chunks |
+| `all-MiniLM-L6-v2` | Generates 384-dimensional text embeddings |
+| NumPy cosine similarity | Ranks query and document vectors in memory |
+| Top-K = 3 | Selects the three highest-ranked chunks |
 | Groq API | Provides LLM-based response generation |
-| Docker Compose | Provides a repeatable application execution environment |
+| Docker Compose | Provides a repeatable application execution setup |
 
-The project does not use model fine-tuning or a dedicated vector database.
+The current implementation does not include:
+
+- Model fine-tuning.
+- A dedicated vector database.
+- A reranking model.
+- A calibrated similarity threshold for rejecting irrelevant retrieval results.
+
+These boundaries are relevant when interpreting the evaluation results and the out-of-scope behavior.
 
 ---
 
-## 14. Repository
+## 13. Repository
 
 [CyberGuard AI on GitHub](https://github.com/Basmala-ElKady/CyberGuard-AI)
